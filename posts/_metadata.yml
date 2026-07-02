@@ -1,0 +1,7 @@
+# Default metadata for all posts
+title-block-banner: false
+comments: false
+format:
+  html:
+    toc: true
+    toc-depth: 2

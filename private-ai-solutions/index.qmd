@@ -1,0 +1,70 @@
+---
+title: "Our Private AI Ecosystem"
+aliases:
+  - /solutions.html
+  - /solutions/
+---
+
+Our Private AI Ecosystem solves the fundamental problem with third-party APIs like OpenAI or Anthropic: they pose unacceptable risks for sensitive enterprise data. Your proprietary information, customer records, and strategic documents should never leave your controlled environment.
+
+We deploy a complete, on-premise AI stack directly onto your infrastructure so you retain full sovereignty, compliance, and cost predictability.
+
+## What We Deploy
+
+:::: {.values-grid}
+:::: {.value-card}
+### Open-weights LLMs
+Carefully selected, enterprise-grade models (Llama 3, Mistral, Phi-3, and others) fine-tuned or configured for your specific use cases and data domains.
+::::
+
+:::: {.value-card}
+### Secure AI Chat Interface
+A familiar, intuitive chat UI that your teams can use immediately. No steep learning curve.
+::::
+
+:::: {.value-card}
+### Agentic Tools
+**- Secure Internet Fetchers:** Equipped with intelligent content filters for safe web access.
+
+**- Company Knowledge Base (RAG):** Systems that exclusively access your internal, siloed data repositories.
+
+**- Ad-Hoc Agentic Tools:** Custom tools that can be developed on-demand for specialized tasks and workflows.
+::::
+
+:::: {.value-card}
+### Monitoring & Governance
+Full oversight dashboards for usage, performance, model behavior, and security posture. Audit logs included.
+::::
+::::
+
+## The Engagement Model
+
+:::: {.engagement-steps}
+:::: {.step}
+<span class="step-num">01</span>
+
+**Needs Assessment & Hardware Sizing**  
+We analyze your workload, data volume, performance targets, and compliance requirements to recommend the right on-premise hardware and model mix.
+::::
+
+:::: {.step}
+<span class="step-num">02</span>
+
+**Rapid Deployment on Your Private Infrastructure**  
+Our engineers install the full stack (LLMs, chat UI, RAG, agents, monitoring) directly onto your servers or private cloud. Typically within days or a few weeks.
+::::
+
+:::: {.step}
+<span class="step-num">03</span>
+
+**Handoff & Fixed-Price Billing**  
+You receive complete documentation, admin training, and optional support. One fixed price. No usage-based token fees, ever.
+::::
+::::
+
+---
+
+Ready to secure your AI operations?
+
+[**Discuss Your Architecture**](https://calendly.com/holobrain-ai){.btn .btn-primary .btn-lg}
+

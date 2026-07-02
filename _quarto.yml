@@ -1,0 +1,58 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - about.qmd
+    - privacy.qmd
+    - private-ai-solutions/index.qmd
+    - resources/index.qmd
+    - posts/*.qmd
+
+website:
+  title: "Holobrain"
+  navbar:
+    title: |
+      <span class="navbar-title-with-icon">
+        <img class="navbar-monoline-icon" src="/images/holobrain-icon-transparent.svg" alt="Holobrain" />
+      </span>
+    background: dark
+    toggle: true
+    left:
+      - text: "Private AI Solutions"
+        href: /private-ai-solutions/
+      - text: "Resources"
+        href: /resources/
+      - text: "About"
+        href: about.qmd
+    right:
+      - text: "Book a Consultation"
+        href: "https://calendly.com/holobrain-ai"
+  page-footer:
+    background: dark
+    left: "© 2026 Holobrain. All rights reserved."
+    center:
+      - text: "Privacy Policy"
+        href: privacy.qmd
+      - text: "Book a Consultation"
+        href: "https://calendly.com/holobrain-ai"
+    right:
+      - icon: github
+        href: https://github.com/holobrain-ai
+
+format:
+  html:
+    toc: false
+    css: styles.css
+    theme:
+      - darkly
+      - custom.scss
+    include-in-header:
+      - text: |
+          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+
+# For GitHub Pages deployment
+# Use: quarto publish gh-pages
+# Or set up GitHub Actions workflow
+
+editor: visual

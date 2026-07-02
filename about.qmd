@@ -1,0 +1,41 @@
+---
+title: "The People Behind Private, Production-Grade AI"
+---
+
+We believe organizations should have the power to choose total privacy when adopting cutting-edge AI. We build the private infrastructure that puts you in complete control, making secure, sovereign AI a reality.
+
+## Meet Our Founders
+
+::: {.values-grid}
+::: {.value-card}
+![](images/ricardo-mendoze.jpeg){.founder-photo alt="Ricardo Mendoza"}
+
+### Ricardo Mendoza
+
+**Co-Founder**
+
+Ricardo is an expert software and embedded systems engineer specializing in low-level platform development and system architecture. With deep experience in the development of the low-level Linux stack, bringing up full operating system solutions, and firmware development, Ricardo is the architect behind our secure on-premise deployments. His extensive background in hardware enablement and core infrastructure guarantees that Holobrain's open-source ecosystems integrate seamlessly and securely directly onto our customers' private servers.
+:::
+
+::: {.value-card}
+![](images/pablo-g-baretto.jpeg){.founder-photo alt="Pablo G Baretto"}
+
+### Pablo G Baretto
+
+**Co-Founder**
+
+Pablo is a software engineer with over 20 years of experience building large-scale backends and data retrieval systems. He specializes in designing and deploying production-grade AI applications, including agentic RAG systems handling millions of records, legal chatbots, and AI-driven compliance reviews. At Holobrain, Pablo ensures our private AI ecosystems deliver consistently reliable results, combatting common industry challenges like hallucination and output drift through systematic evaluations and proven, tool-agnostic frameworks.
+:::
+:::
+
+## The Wider Holobrain Team
+
+### Specialized AI Engineers, DevOps Experts, and Security Specialists
+
+Behind our founders is a dedicated team built for the highest enterprise standards. We don't just hand over code; we architect, deploy, and optimize complete private AI ecosystems tailored to your exact workflows. Our collective expertise ensures your custom deployment is secure, robust, and fully optimized for your unique hardware infrastructure.
+
+---
+
+Ready for a deeper discussion?
+
+[**Schedule a Technical Deep-Dive**](https://calendly.com/holobrain-ai){.btn .btn-primary .btn-lg}

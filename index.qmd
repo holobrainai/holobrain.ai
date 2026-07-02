@@ -1,0 +1,96 @@
+---
+title: "Holobrain"
+format:
+  html:
+    page-layout: full
+    title-block-style: none
+---
+
+::: {.hero}
+![](images/holobrain-logo-transparent.svg){.hero-logo alt="Holobrain"}
+
+# Enterprise AI. Zero Data Exposure.
+
+We deliver a complete, private AI ecosystem that includes open-weights LLMs, a chat interface, company knowledge base (RAG), automated AI agents tools and monitoring. All deployed on a fully scalable, highly secure infrastructure foundation on your own servers. 
+
+Guaranteed data sovereignty, zero token fees and a fixed-price implementation.
+
+[**Book a Consultation**](https://calendly.com/holobrain-ai){.btn .btn-primary .btn-lg}
+:::
+
+## Shared AI vs. Your Private AI
+
+::: {.comparison-grid}
+::: {.risk-card}
+### Shared AI
+
+
+- High risk of company data leakage, an unaffordable exposure
+- Unpredictable token costs that scale with usage
+- Loss of operational control to third-party providers
+- Hidden fees and vendor lock-in
+:::
+
+::: {.advantage-card}
+### Your Private AI
+
+- Your data never leaves your premises
+- Predictable Capex with fixed-price deployments
+- 100% operational control on your infrastructure
+- No per-token surprises or recurring API fees
+:::
+:::
+
+## Key Pillars
+
+::: {.pillars}
+::: {.pillar}
+### Total Data Sovereignty
+
+Privacy by design for highly regulated industries. Your hardware, your rules.
+:::
+
+::: {.pillar}
+### Tailored Open-Source Components
+
+AI Chat, reliable LLMs, and privacy-preserving agentic tools built on proven open-source foundations.
+:::
+
+::: {.pillar}
+### Rapid, Fixed-Price Deployment
+
+No hidden fees, just the capabilities you actually need. Deployed in weeks, not months.
+:::
+:::
+
+## Industries We Protect
+
+::: {.industries}
+::: {.industry-card}
+Pharmaceuticals & Biotech (R&D-focused)
+:::
+
+::: {.industry-card}
+Healthcare & Life Sciences
+:::
+
+::: {.industry-card}
+Financial Services
+:::
+
+::: {.industry-card}
+Legal & Professional Services
+:::
+
+::: {.industry-card}
+Manufacturing & Industrial
+:::
+
+::: {.industry-card}
+Critical Infrastructure & Energy
+:::
+:::
+
+## Ready to make your AI private?
+
+[**Discuss Your Architecture**](https://calendly.com/holobrain-ai){.btn .btn-primary .btn-lg}

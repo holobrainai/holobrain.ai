@@ -1,0 +1,22 @@
+---
+title: "Technical Demo: Secure Retrieval-Augmented Generation"
+description: "Watch how Holobrain's private AI chat retrieves only authorized internal documents."
+date: 2026-06-10
+categories: [Technical Demos]
+author: "Holobrain Team"
+---
+
+::: {.callout-note}
+**Video Placeholder**
+
+Embed your YouTube demo here showing the Holobrain chat interface performing a secure RAG query against internal knowledge bases with no external data leakage.
+:::
+
+This demo illustrates:
+
+1. User asks a question about internal policy documents
+2. System retrieves only relevant chunks from approved repositories
+3. Response is generated entirely on-premise
+4. Full audit log of the retrieval and generation steps
+
+Contact us for a live walkthrough of the secure agentic tooling.

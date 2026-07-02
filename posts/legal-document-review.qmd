@@ -1,0 +1,27 @@
+---
+title: "How Legal Firms Use Private LLMs for Document Review"
+description: "A case study on deploying secure, on-premise LLMs for contract analysis and e-discovery."
+date: 2026-06-15
+categories: [Case Studies, Legal]
+author: "Holobrain Team"
+---
+
+Large law firms handle thousands of sensitive documents daily. Sending contracts, discovery materials, or client communications to third-party AI APIs creates unacceptable confidentiality and compliance risks.
+
+## The Challenge
+
+- Strict attorney-client privilege requirements
+- Need for rapid document review without exposing data
+- Desire to leverage modern LLM capabilities internally
+
+## The Holobrain Solution
+
+We deployed a private Llama-3-based RAG system connected exclusively to the firm's secure document management system. All inference runs on hardware inside their data center.
+
+Key outcomes:
+
+- 40% reduction in junior associate review time
+- Zero data exfiltration events
+- Full audit trail for every AI-assisted review
+
+The system includes citation grounding so every generated summary links back to source paragraphs — essential for defensibility in legal proceedings.
