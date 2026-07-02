@@ -5,7 +5,7 @@ project:
     - index.qmd
     - about.qmd
     - privacy.qmd
-    - private-ai-solutions/index.qmd
+    - private-ai-solutions.qmd
     - resources/index.qmd
     - posts/*.qmd
 
@@ -20,13 +20,13 @@ website:
     toggle: true
     left:
       - text: "Private AI Solutions"
-        href: /private-ai-solutions/
+        href: private-ai-solutions.qmd
       - text: "Resources"
         href: /resources/
       - text: "About"
         href: about.qmd
     right:
-      - text: "Book a Consultation"
+      - text: "Plan Your Private AI"
         href: "https://calendly.com/holobrain-ai"
   page-footer:
     background: dark
@@ -34,7 +34,7 @@ website:
     center:
       - text: "Privacy Policy"
         href: privacy.qmd
-      - text: "Book a Consultation"
+      - text: "Plan Your Private AI"
         href: "https://calendly.com/holobrain-ai"
     right:
       - icon: github

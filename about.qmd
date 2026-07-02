@@ -4,7 +4,9 @@ title: "The People Behind Private, Production-Grade AI"
 
 We believe organizations should have the power to choose total privacy when adopting cutting-edge AI. We build the private infrastructure that puts you in complete control, making secure, sovereign AI a reality.
 
+::: {.mt-5}
 ## Meet Our Founders
+:::
 
 ::: {.values-grid}
 ::: {.value-card}
@@ -36,6 +38,6 @@ Behind our founders is a dedicated team built for the highest enterprise standar
 
 ---
 
-Ready for a deeper discussion?
+## Ready for a deeper discussion?
 
 [**Schedule a Technical Deep-Dive**](https://calendly.com/holobrain-ai){.btn .btn-primary .btn-lg}

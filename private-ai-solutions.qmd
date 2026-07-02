@@ -9,7 +9,9 @@ Our Private AI Ecosystem solves the fundamental problem with third-party APIs li
 
 We deploy a complete, on-premise AI stack directly onto your infrastructure so you retain full sovereignty, compliance, and cost predictability.
 
+::: {.mt-5}
 ## What We Deploy
+:::
 
 :::: {.values-grid}
 :::: {.value-card}
@@ -64,7 +66,6 @@ You receive complete documentation, admin training, and optional support. One fi
 
 ---
 
-Ready to secure your AI operations?
+## Ready to secure your AI operations?
 
 [**Discuss Your Architecture**](https://calendly.com/holobrain-ai){.btn .btn-primary .btn-lg}
-
