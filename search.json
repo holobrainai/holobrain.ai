@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "private-ai-solutions.html",
+    "href": "private-ai-solutions.html",
+    "title": "Our Private AI Ecosystem",
+    "section": "",
+    "text": "Our Private AI Ecosystem solves the fundamental problem with third-party APIs like OpenAI or Anthropic: they pose unacceptable risks for sensitive enterprise data. Your proprietary information, customer records, and strategic documents should never leave your controlled environment.\nWe deploy a complete, on-premise AI stack directly onto your infrastructure so you retain full sovereignty, compliance, and cost predictability."
+  },
+  {
+    "objectID": "private-ai-solutions.html#what-we-deploy",
+    "href": "private-ai-solutions.html#what-we-deploy",
+    "title": "Our Private AI Ecosystem",
+    "section": "What We Deploy",
+    "text": "What We Deploy"
+  },
+  {
+    "objectID": "private-ai-solutions.html#the-engagement-model",
+    "href": "private-ai-solutions.html#the-engagement-model",
+    "title": "Our Private AI Ecosystem",
+    "section": "The Engagement Model",
+    "text": "The Engagement Model\n\n\n01\nNeeds Assessment & Hardware Sizing\nWe analyze your workload, data volume, performance targets, and compliance requirements to recommend the right on-premise hardware and model mix.\n\n\n02\nRapid Deployment on Your Private Infrastructure\nOur engineers install the full stack (LLMs, chat UI, RAG, agents, monitoring) directly onto your servers or private cloud. Typically within days or a few weeks.\n\n\n03\nHandoff & Fixed-Price Billing\nYou receive complete documentation, admin training, and optional support. One fixed price. No usage-based token fees, ever."
+  },
+  {
+    "objectID": "private-ai-solutions.html#ready-to-secure-your-ai-operations",
+    "href": "private-ai-solutions.html#ready-to-secure-your-ai-operations",
+    "title": "Our Private AI Ecosystem",
+    "section": "Ready to secure your AI operations?",
+    "text": "Ready to secure your AI operations?\nDiscuss Your Architecture"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "The People Behind Private, Production-Grade AI",
+    "section": "",
+    "text": "We believe organizations should have the power to choose total privacy when adopting cutting-edge AI. We build the private infrastructure that puts you in complete control, making secure, sovereign AI a reality."
+  },
+  {
+    "objectID": "about.html#meet-our-founders",
+    "href": "about.html#meet-our-founders",
+    "title": "The People Behind Private, Production-Grade AI",
+    "section": "Meet Our Founders",
+    "text": "Meet Our Founders"
+  },
+  {
+    "objectID": "about.html#the-wider-holobrain-team",
+    "href": "about.html#the-wider-holobrain-team",
+    "title": "The People Behind Private, Production-Grade AI",
+    "section": "The Wider Holobrain Team",
+    "text": "The Wider Holobrain Team\n\nSpecialized AI Engineers, DevOps Experts, and Security Specialists\nBehind our founders is a dedicated team built for the highest enterprise standards. We don’t just hand over code; we architect, deploy, and optimize complete private AI ecosystems tailored to your exact workflows. Our collective expertise ensures your custom deployment is secure, robust, and fully optimized for your unique hardware infrastructure."
+  },
+  {
+    "objectID": "about.html#ready-for-a-deeper-discussion",
+    "href": "about.html#ready-for-a-deeper-discussion",
+    "title": "The People Behind Private, Production-Grade AI",
+    "section": "Ready for a deeper discussion?",
+    "text": "Ready for a deeper discussion?\nSchedule a Technical Deep-Dive"
+  },
+  {
+    "objectID": "index.html#shared-ai-vs.-your-private-ai",
+    "href": "index.html#shared-ai-vs.-your-private-ai",
+    "title": "Holobrain",
+    "section": "Shared AI vs. Your Private AI",
+    "text": "Shared AI vs. Your Private AI\n\n\nShared AI\n\nHigh risk of company data leakage, an unaffordable exposure\nUnpredictable token costs that scale with usage\nLoss of operational control to third-party providers\nHidden fees and vendor lock-in\n\n\n\nYour Private AI\n\nYour data never leaves your premises\nPredictable Capex with fixed-price deployments\n100% operational control on your infrastructure\nNo per-token surprises or recurring API fees"
+  },
+  {
+    "objectID": "index.html#key-pillars",
+    "href": "index.html#key-pillars",
+    "title": "Holobrain",
+    "section": "Key Pillars",
+    "text": "Key Pillars\n\n\nTotal Data Sovereignty\nPrivacy by design for highly regulated industries. Your hardware, your rules.\n\n\nTailored Open-Source Components\nAI Chat, reliable LLMs, and privacy-preserving agentic tools built on proven open-source foundations.\n\n\nRapid, Fixed-Price Deployment\nNo hidden fees, just the capabilities you actually need. Deployed in weeks, not months."
+  },
+  {
+    "objectID": "index.html#industries-we-protect",
+    "href": "index.html#industries-we-protect",
+    "title": "Holobrain",
+    "section": "Industries We Protect",
+    "text": "Industries We Protect\n\n\nPharmaceuticals & Biotech (R&D-focused)\n\n\nHealthcare & Life Sciences\n\n\nFinancial Services\n\n\nLegal & Professional Services\n\n\nManufacturing & Industrial\n\n\nCritical Infrastructure & Energy"
+  },
+  {
+    "objectID": "index.html#ready-to-make-your-ai-private",
+    "href": "index.html#ready-to-make-your-ai-private",
+    "title": "Holobrain",
+    "section": "Ready to make your AI private?",
+    "text": "Ready to make your AI private?\nDiscuss Your Architecture"
+  },
+  {
+    "objectID": "privacy.html",
+    "href": "privacy.html",
+    "title": "Privacy Policy",
+    "section": "",
+    "text": "Holobrain is committed to protecting your privacy. We do not collect or transmit any of your enterprise data. All AI processing happens on your infrastructure."
+  },
+  {
+    "objectID": "privacy.html#website-analytics",
+    "href": "privacy.html#website-analytics",
+    "title": "Privacy Policy",
+    "section": "Website analytics",
+    "text": "Website analytics\nThis public website uses Google Analytics 4 to understand how visitors use our site (for example, pages viewed, referrer, and device or browser type). Analytics only runs if you accept cookies via the cookie consent banner. You can decline cookies and still browse the site; in that case, no analytics data is collected.\nFor questions regarding data handling during our engagement, please contact us directly.\nBack to Home"
+  }
+]

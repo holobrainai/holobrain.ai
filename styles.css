@@ -1,0 +1,476 @@
+/* Holobrain — Dark-first, modern tech aesthetic */
+
+:root {
+  --accent: #3b82f6;           /* vibrant tech blue */
+  --accent-600: #2563eb;
+  --bg: #0b1220;
+  --surface: #111827;
+  --surface-2: #1f2937;
+  --text: #e5e7eb;
+  --text-muted: #9ca3af;
+  --border: #334155;
+  --risk-bg: #1f2937;
+  --risk-border: #7f1d1d;
+  --adv-bg: #0f172a;
+  --adv-border: #166534;
+  --font-stack: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --bs-font-sans-serif: var(--font-stack);
+  --bs-body-font-family: var(--font-stack);
+  --bs-btn-font-family: var(--font-stack);
+  --bs-headings-font-family: var(--font-stack);
+}
+
+/* Global typography — unified to Plus Jakarta Sans */
+body,
+p,
+.lead,
+li,
+.navbar,
+.page-footer,
+.btn,
+.card,
+input,
+textarea,
+select,
+label {
+  font-family: var(--font-stack);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand,
+.hero h1 {
+  font-family: var(--font-stack);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar .navbar-container {
+  align-items: center;
+}
+
+.navbar .navbar-brand-container {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-title-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.navbar .navbar-brand {
+  display: flex;
+  align-items: center;
+  padding-top: var(--bs-navbar-padding-y);
+  padding-bottom: var(--bs-navbar-padding-y);
+  line-height: 1;
+  color: var(--text) !important;
+}
+
+.navbar-monoline-icon {
+  width: 30px;
+  height: 30px;
+  display: block;
+  flex: 0 0 auto;
+  color: var(--text);
+}
+
+.navbar .nav-link {
+  display: flex;
+  align-items: center;
+  color: var(--text) !important;
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+  color: #fff !important;
+}
+
+/* ONLY style the Calendly CTA button — never other nav links */
+.navbar .nav-link[href*="calendly.com"] {
+  background-color: var(--accent);
+  color: #fff !important;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  border-radius: 6px;
+  margin-left: 0.5rem;
+  font-size: 0.9rem;
+  transition: background-color 0.15s ease;
+}
+
+.navbar .nav-link[href*="calendly.com"]:hover {
+  background-color: var(--accent-600) !important;
+  color: #fff !important;
+}
+
+/* Hero */
+#quarto-document-content:has(.hero) #title-block-header {
+  display: none;
+}
+
+.hero {
+  padding: 2.5rem 0 3rem;
+  text-align: center;
+}
+
+.hero-logo {
+  display: block;
+  height: 101px;
+  width: auto;
+  margin: 0 auto 1.75rem;
+}
+
+.hero h1 {
+  font-size: 3.1rem;
+  line-height: 1.05;
+  margin-bottom: 1rem;
+  color: #f1f5f9;
+}
+
+.hero .lead {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  max-width: 680px;
+  margin: 0 auto 2rem;
+}
+
+.hero p:has(.btn) {
+  margin-top: 2.5rem;
+}
+
+/* Comparison cards */
+.comparison-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin: 3rem 0;
+}
+
+@media (max-width: 768px) {
+  .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.risk-card, .advantage-card {
+  padding: 1.75rem;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+
+.risk-card {
+  background: #1c1917;
+  border-color: #854d0e;
+}
+
+.advantage-card {
+  background: #0c1a14;
+  border-color: #166534;
+}
+
+/* Key Pillars */
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin: 3rem 0;
+}
+
+.pillar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+}
+
+.pillar h3 {
+  color: var(--accent);
+  margin-top: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Industries — 2 rows × 3 columns */
+.industries {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin: 3rem 0;
+}
+
+@media (max-width: 768px) {
+  .industries {
+    grid-template-columns: 1fr;
+  }
+}
+
+.industry-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* Engagement steps on Solutions */
+.engagement-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.step {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.1rem 1.4rem;
+}
+
+/* First paragraph holds the number badge */
+.step > p:first-child {
+  margin: 0;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+/* Content paragraph */
+.step > p:last-child {
+  margin: 0;
+  flex: 1;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.step-num {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  background: var(--accent);
+  color: white;
+  font-family: var(--font-stack);
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 6px rgba(59, 130, 246, 0.15);
+}
+
+/* Insights cards */
+.listing .card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.listing .card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.2);
+}
+
+/* Footer */
+.page-footer {
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.page-footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.page-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-600);
+  border-color: var(--accent-600);
+}
+
+/* General content links */
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: #60a5fa;
+}
+
+/* Dark-only site:
+   We intentionally do not provide a light palette override. */
+
+/* Insights listing UI (sort/filter/category) — ensure readable in both modes */
+.quarto-listing .input-group-text,
+.quarto-listing .form-select,
+.quarto-listing .form-control {
+  background-color: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.quarto-listing .form-control::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+
+.quarto-listing .form-select:focus,
+.quarto-listing .form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.22);
+}
+
+.quarto-listing-category-title {
+  color: var(--text);
+}
+
+.quarto-listing-category .category {
+  color: var(--text);
+}
+
+.quarto-listing-category .category:hover {
+  color: #fff;
+}
+
+/* Reading width constraint for optimal readability (~70-80 chars) */
+.page-content p,
+article p,
+main p,
+.industry-card p {
+  margin: 0;
+}
+
+/* Core Values as cards in grid */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+.value-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.75rem 1.5rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.value-card h3 {
+  color: var(--accent);
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.value-card .icon {
+  font-size: 1.4rem;
+  opacity: 0.9;
+}
+
+.founder-photo {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 1.25rem;
+  border: 3px solid var(--border);
+}
+
+.founder-social {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.founder-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text-muted);
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.founder-social-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.founder-social-link svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  fill: currentColor;
+}
+
+/* Who we serve / industries as cards too if needed */
+.serve-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.serve-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.1rem;
+  text-align: center;
+}
+
+/* Increased breathing room between major sections */
+h2 {
+  margin-top: 3.5rem;
+  margin-bottom: 1.25rem;
+}
+
+h3 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+section, .hero, .comparison-grid, .pillars, .industries, .engagement-steps {
+  margin-bottom: 2.5rem;
+}
