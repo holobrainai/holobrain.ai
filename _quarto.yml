@@ -12,7 +12,7 @@ project:
 website:
   title: "Holobrain"
   site-url: https://holobrain.ai
-  google-analytics: "G-XXXXXXXXXX"
+  google-analytics: "G-PBEP8VVQJX"
   cookie-consent: true
   navbar:
     title: |
