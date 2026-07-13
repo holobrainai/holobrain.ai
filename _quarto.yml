@@ -1,16 +1,19 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - CNAME
   render:
     - index.qmd
     - about.qmd
     - privacy.qmd
     - private-ai-solutions.qmd
-    - resources/index.qmd
-    - posts/*.qmd
 
 website:
   title: "Holobrain"
+  site-url: https://holobrain.ai
+  google-analytics: "G-XXXXXXXXXX"
+  cookie-consent: true
   navbar:
     title: |
       <span class="navbar-title-with-icon">
@@ -21,8 +24,6 @@ website:
     left:
       - text: "Private AI Solutions"
         href: private-ai-solutions.qmd
-      - text: "Resources"
-        href: /resources/
       - text: "About"
         href: about.qmd
     right:
@@ -54,9 +55,5 @@ format:
           <link rel="icon" href="/images/favicon.ico" sizes="any">
           <link rel="icon" href="/images/favicon-32x32.png" type="image/png" sizes="32x32">
           <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-
-# For GitHub Pages deployment
-# Use: quarto publish gh-pages
-# Or set up GitHub Actions workflow
 
 editor: visual
