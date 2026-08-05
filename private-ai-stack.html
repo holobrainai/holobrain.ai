@@ -2,20 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Our Private AI Ecosystem – Holobrain</title>
+<title>Our Private AI Stack – Holobrain</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -41,10 +44,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c62ffd078e9e78ef12b226c0a7eeee36.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-c02447202a7338be66f69d71ab20bdec.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -104,6 +107,30 @@ cookieconsent.run({
 <link rel="icon" href="./images/favicon.ico" sizes="any">
 <link rel="icon" href="./images/favicon-32x32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
+<script>
+(function () {
+  function addNavbarNvidiaBadge() {
+    var navbar = document.querySelector(".navbar .navbar-container");
+    if (!navbar || navbar.querySelector(".navbar-center-badge")) return;
+    var wrap = document.createElement("div");
+    wrap.className = "navbar-center-badge";
+    var img = document.createElement("img");
+    var iconLink = document.querySelector('link[rel="icon"][type="image/svg+xml"]');
+    img.src = iconLink
+      ? iconLink.getAttribute("href").replace(/favicon\.svg$/, "holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png")
+      : "images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png";
+    img.alt = "NVIDIA Inception Program";
+    img.className = "navbar-nvidia-badge";
+    wrap.appendChild(img);
+    navbar.appendChild(wrap);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", addNavbarNvidiaBadge);
+  } else {
+    addNavbarNvidiaBadge();
+  }
+})();
+</script>
 
 
 <link rel="stylesheet" href="styles.css">
@@ -115,11 +142,6 @@ cookieconsent.run({
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title"><span class="navbar-title-with-icon"> <img class="navbar-monoline-icon" src="./images/holobrain-icon-transparent.svg" alt="Holobrain"> </span></span>
-    </a>
-  </div>
             <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
@@ -127,8 +149,16 @@ cookieconsent.run({
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link active" href="./private-ai-solutions.html" aria-current="page"> 
-<span class="menu-text">Private AI Solutions</span></a>
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text"><img src="images/holobrain-logo-transparent.svg" alt="Holobrain" class="navbar-menu-logo"></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./private-ai-stack.html" aria-current="page"> 
+<span class="menu-text">Private AI Stack</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./faq.html"> 
+<span class="menu-text">FAQ</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
@@ -157,7 +187,7 @@ cookieconsent.run({
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Our Private AI Ecosystem</h1>
+<h1 class="title">Our Private AI Stack</h1>
 </div>
 
 
@@ -174,54 +204,71 @@ cookieconsent.run({
 </header>
 
 
-<p>Our Private AI Ecosystem solves the fundamental problem with third-party APIs like OpenAI or Anthropic: they pose unacceptable risks for sensitive enterprise data. Your proprietary information, customer records, and strategic documents should never leave your controlled environment.</p>
-<p>We deploy a complete, on-premise AI stack directly onto your infrastructure so you retain full sovereignty, compliance, and cost predictability.</p>
-<section id="what-we-deploy" class="level2 mt-5">
-<h2 class="anchored" data-anchor-id="what-we-deploy">What We Deploy</h2>
+<p>Big AI platforms provide powerful features, but they charge based on usage tokens and introduce the critical risk of exposing your employees’ prompts and sensitive company data.</p>
+<p>Our Private AI Stack provides you with the same advanced capabilities as major cloud AI platforms, leveraged on reliable open-source components and advanced open-weights AI models.</p>
+<p>The difference? <strong>Not a single byte of data ever leaves your environment.</strong> We ensure complete data privacy and sovereignty, scalability, enterprise-grade security and predictable, affordable costs.</p>
+<section id="core-capabilities-of-our-system" class="level2">
+<h2 class="anchored" data-anchor-id="core-capabilities-of-our-system">Core Capabilities of Our System</h2>
+<div class="capability-list">
+<ul>
+<li><strong>Curated Flexibility:</strong> We build your system using a highly tested list of open-source components (like Ragflow, Onyx.ai, Librechat, LiteLLM, vLLM and more) so you get exactly the tools you need.</li>
+<li><strong>Robustness &amp; Scalability:</strong> Powered by Kubernetes. In business terms, this means your AI infrastructure can automatically scale up during high-demand periods, self-heal if a process fails and maintain rigorous, enterprise-grade security.</li>
+<li><strong>Complete Ownership:</strong> You own the hardware, the data and the deployment. We ensure you only pay for what you need.</li>
+</ul>
+</div>
 </section>
+<section id="the-private-ai-stack-components" class="level2">
+<h2 class="anchored" data-anchor-id="the-private-ai-stack-components">The Private AI Stack Components</h2>
 <div class="values-grid">
 <section id="open-weights-llms" class="level3 value-card">
-<h3 class="anchored" data-anchor-id="open-weights-llms">Open-weights LLMs</h3>
-<p>Carefully selected, enterprise-grade models (Llama 3, Mistral, Phi-3, and others) fine-tuned or configured for your specific use cases and data domains.</p>
+<h3 class="anchored" data-anchor-id="open-weights-llms">Open-Weights LLMs</h3>
+<p>We select, configure and install top-tier open-weights foundation models such as <strong>Llama, Qwen and Mistral</strong>. These act as the powerful “brains” of your system, keeping advanced reasoning entirely in-house.</p>
 </section>
-<section id="secure-ai-chat-interface" class="level3 value-card">
-<h3 class="anchored" data-anchor-id="secure-ai-chat-interface">Secure AI Chat Interface</h3>
-<p>A familiar, intuitive chat UI that your teams can use immediately. No steep learning curve.</p>
+<section id="applications" class="level3 value-card">
+<h3 class="anchored" data-anchor-id="applications">Applications</h3>
+<p>A suite of tested tools: <strong>LibreChat</strong> for an intuitive interface, <strong>buzz.xyz</strong> for collaboration and <strong>Anarlogs</strong> for meeting transcripts. We implement <strong>Ragflow</strong> and <strong>Onyx.ai</strong> for Enterprise Search and RAG (Retrieval-Augmented Generation). RAG allows the AI to securely read your siloed documents, giving you accurate, context-aware answers based strictly on your data.</p>
 </section>
-<section id="agentic-tools" class="level3 value-card">
-<h3 class="anchored" data-anchor-id="agentic-tools">Agentic Tools</h3>
-<p><strong>- Secure Internet Fetchers:</strong> Equipped with intelligent content filters for safe web access.</p>
-<p><strong>- Company Knowledge Base (RAG):</strong> Systems that exclusively access your internal, siloed data repositories.</p>
-<p><strong>- Ad-Hoc Agentic Tools:</strong> Custom tools that can be developed on-demand for specialized tasks and workflows.</p>
+<section id="custom-secure-agents" class="level3 value-card">
+<h3 class="anchored" data-anchor-id="custom-secure-agents">Custom &amp; Secure Agents</h3>
+<p>We include our proprietary <strong>Internet-Fetcher</strong>—a tool that allows the AI to browse the web for real-time data without exposing any of your private prompt information. If open-source components don’t fit a specific need, we develop <strong>ad-hoc agentic tools</strong> (e.g., automated finance report generation directly from your ERP).</p>
 </section>
-<section id="monitoring-governance" class="level3 value-card">
-<h3 class="anchored" data-anchor-id="monitoring-governance">Monitoring &amp; Governance</h3>
-<p>Full oversight dashboards for usage, performance, model behavior, and security posture. Audit logs included.</p>
+<section id="monitoring-observability" class="level3 value-card">
+<h3 class="anchored" data-anchor-id="monitoring-observability">Monitoring &amp; Observability</h3>
+<p>A comprehensive observability stack featuring <strong>Elasticsearch</strong> (logs), <strong>Phoenix Arize</strong> (detailed LLM tracing) and <strong>Prometheus</strong> (metrics). This guarantees full traceability of every request, response and agent behavior, giving you total oversight over security, performance and model alignment.</p>
 </section>
 </div>
-<section id="the-engagement-model" class="level2">
-<h2 class="anchored" data-anchor-id="the-engagement-model">The Engagement Model</h2>
-<div class="engagement-steps">
+</section>
+<section id="the-engagement-deployment-model" class="level2">
+<h2 class="anchored" data-anchor-id="the-engagement-deployment-model">The Engagement &amp; Deployment Model</h2>
+<div class="engagement-steps engagement-timeline">
 <div class="step">
 <p><span class="step-num">01</span></p>
-<p><strong>Needs Assessment &amp; Hardware Sizing</strong><br>
-We analyze your workload, data volume, performance targets, and compliance requirements to recommend the right on-premise hardware and model mix.</p>
+<p><strong>Features &amp; Hardware Assessment</strong><br>
+We select the exact mix of tested open-source components for your Private AI stack and determine if any custom, ad-hoc agentic apps need to be developed for your workflows. Concurrently, we perform a precise hardware sizing assessment to ensure high performance while avoiding unnecessary GPU costs.</p>
 </div>
 <div class="step">
 <p><span class="step-num">02</span></p>
-<p><strong>Rapid Deployment on Your Private Infrastructure</strong><br>
-Our engineers install the full stack (LLMs, chat UI, RAG, agents, monitoring) directly onto your servers or private cloud. Typically within days or a few weeks.</p>
+<p><strong>Server Sourcing &amp; Onboarding</strong><br>
+Your components run on your servers. Whether you host them in your own data center, a colocation facility, or with a trusted dedicated server provider (we can recommend our trusted partners), we assist you through the end-to-end hardware onboarding process.</p>
 </div>
 <div class="step">
 <p><span class="step-num">03</span></p>
-<p><strong>Handoff &amp; Fixed-Price Billing</strong><br>
-You receive complete documentation, admin training, and optional support. One fixed price. No usage-based token fees, ever.</p>
+<p><strong>Infrastructure Deployment &amp; Data Loading</strong><br>
+We deploy the Kubernetes infrastructure and install your selected AI components. We also manage the data loading process (such as ingesting your company documents into the RAG system). By the end of this phase, your Private AI environment is fully functional and ready to be tested.</p>
+</div>
+<div class="step">
+<p><span class="step-num">04</span></p>
+<p><strong>Exhaustive Testing &amp; AI Evals</strong><br>
+We conduct rigorous testing across all use cases with your real users. To ensure reliability and safety, hallucinations and inaccurate answers are actively prevented through comprehensive error analysis driven by advanced AI evaluation frameworks.</p>
+</div>
+<div class="step">
+<p><span class="step-num">05</span></p>
+<p><strong>Documentation &amp; Training</strong><br>
+We provide complete documentation for your new system. We conduct tailored training sessions for both your administrative teams and end-users, ensuring a smooth handoff and immediate productivity.</p>
 </div>
 </div>
 <hr>
-</section>
-<section id="ready-to-secure-your-ai-operations" class="level2">
-<h2 class="anchored" data-anchor-id="ready-to-secure-your-ai-operations">Ready to secure your AI operations?</h2>
+<p>Ready to secure your AI operations?</p>
 <p><a href="https://calendly.com/holobrain-ai" class="btn btn-primary btn-lg"><strong>Discuss Your Architecture</strong></a></p>
 
 
@@ -632,10 +679,10 @@ You receive complete documentation, admin training, and optional support. One fi
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Holobrain. All rights reserved.</p>
-</div>   
-    <div class="nav-footer-center">
       <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+ © 2026 Holobrain. All rights reserved.
+  </li>  
     <li class="nav-item">
     <a class="nav-link" href="./privacy.html">
 <p>Privacy Policy</p>
@@ -646,8 +693,18 @@ You receive complete documentation, admin training, and optional support. One fi
 <p>Plan Your Private AI</p>
 </a>
   </li>  
+    <li class="nav-item">
+ <a href="#" id="open_preferences_center">Cookie Preferences</a>
+  </li>  
 </ul>
-    <div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
+    </div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+ <img src="images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png" alt="NVIDIA Inception Program" class="footer-nvidia-badge">
+  </li>  
+</ul>
+    </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -41,10 +44,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-0b867930c04d4d7390adb9ec500028de.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-1cbc98e5aac05fd4b2865c99340e0465.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -104,6 +107,30 @@ cookieconsent.run({
 <link rel="icon" href="./images/favicon.ico" sizes="any">
 <link rel="icon" href="./images/favicon-32x32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
+<script>
+(function () {
+  function addNavbarNvidiaBadge() {
+    var navbar = document.querySelector(".navbar .navbar-container");
+    if (!navbar || navbar.querySelector(".navbar-center-badge")) return;
+    var wrap = document.createElement("div");
+    wrap.className = "navbar-center-badge";
+    var img = document.createElement("img");
+    var iconLink = document.querySelector('link[rel="icon"][type="image/svg+xml"]');
+    img.src = iconLink
+      ? iconLink.getAttribute("href").replace(/favicon\.svg$/, "holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png")
+      : "images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png";
+    img.alt = "NVIDIA Inception Program";
+    img.className = "navbar-nvidia-badge";
+    wrap.appendChild(img);
+    navbar.appendChild(wrap);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", addNavbarNvidiaBadge);
+  } else {
+    addNavbarNvidiaBadge();
+  }
+})();
+</script>
 
 
 <link rel="stylesheet" href="styles.css">
@@ -115,11 +142,6 @@ cookieconsent.run({
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title"><span class="navbar-title-with-icon"> <img class="navbar-monoline-icon" src="./images/holobrain-icon-transparent.svg" alt="Holobrain"> </span></span>
-    </a>
-  </div>
             <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
@@ -127,8 +149,16 @@ cookieconsent.run({
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./private-ai-solutions.html"> 
-<span class="menu-text">Private AI Solutions</span></a>
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text"><img src="images/holobrain-logo-transparent.svg" alt="Holobrain" class="navbar-menu-logo"></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./private-ai-stack.html"> 
+<span class="menu-text">Private AI Stack</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./faq.html"> 
+<span class="menu-text">FAQ</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
@@ -161,15 +191,11 @@ cookieconsent.run({
 </header>
 
 
-<div class="hero">
-<p><img src="images/holobrain-logo-transparent.svg" class="hero-logo img-fluid" alt="Holobrain"></p>
-<section id="enterprise-ai.-zero-data-exposure." class="level1">
+<section id="enterprise-ai.-zero-data-exposure." class="level1 hero">
 <h1>Enterprise AI. Zero Data Exposure.</h1>
-<p>We deliver a complete, private AI ecosystem that includes open-weights LLMs, a chat interface, company knowledge base (RAG), automated AI agents tools and monitoring. All deployed on a fully scalable, highly secure infrastructure foundation on your own servers.</p>
-<p>Guaranteed data sovereignty, zero token fees and a fixed-price implementation.</p>
+<p>To provide the capabilities of major AI platforms without the risk of exposing your company data, we deploy a complete, private AI system using reliable, industry-standard open-source components. Running directly on your own servers, this system guarantees data sovereignty and privacy, eliminates token fees and is delivered as a fixed-price implementation.</p>
 <p><a href="https://calendly.com/holobrain-ai" class="btn btn-primary btn-lg"><strong>Plan Your Private AI</strong></a></p>
 </section>
-</div>
 <section id="shared-ai-vs.-your-private-ai" class="level2">
 <h2 class="anchored" data-anchor-id="shared-ai-vs.-your-private-ai">Shared AI vs.&nbsp;Your Private AI</h2>
 <div class="comparison-grid">
@@ -193,16 +219,16 @@ cookieconsent.run({
 </section>
 </div>
 </section>
-<section id="key-pillars" class="level2">
-<h2 class="anchored" data-anchor-id="key-pillars">Key Pillars</h2>
+<section id="our-key-pillars" class="level2">
+<h2 class="anchored" data-anchor-id="our-key-pillars">Our Key Pillars</h2>
 <div class="pillars">
 <section id="total-data-sovereignty" class="level3 pillar">
 <h3 class="anchored" data-anchor-id="total-data-sovereignty">Total Data Sovereignty</h3>
 <p>Privacy by design for highly regulated industries. Your hardware, your rules.</p>
 </section>
-<section id="tailored-open-source-components" class="level3 pillar">
-<h3 class="anchored" data-anchor-id="tailored-open-source-components">Tailored Open-Source Components</h3>
-<p>AI Chat, reliable LLMs, and privacy-preserving agentic tools built on proven open-source foundations.</p>
+<section id="reliable-open-source-components" class="level3 text-center pillar">
+<h3 class="text-center anchored" data-anchor-id="reliable-open-source-components">Reliable Open-Source Components</h3>
+<p>Your system includes open-weights LLMs, diverse UIs, RAG, private APIs, meeting transcriptions and secure internet connectivity, powered by proven open-source components.</p>
 </section>
 <section id="rapid-fixed-price-deployment" class="level3 pillar">
 <h3 class="anchored" data-anchor-id="rapid-fixed-price-deployment">Rapid, Fixed-Price Deployment</h3>
@@ -645,10 +671,10 @@ cookieconsent.run({
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Holobrain. All rights reserved.</p>
-</div>   
-    <div class="nav-footer-center">
       <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+ © 2026 Holobrain. All rights reserved.
+  </li>  
     <li class="nav-item">
     <a class="nav-link" href="./privacy.html">
 <p>Privacy Policy</p>
@@ -659,8 +685,18 @@ cookieconsent.run({
 <p>Plan Your Private AI</p>
 </a>
   </li>  
+    <li class="nav-item">
+ <a href="#" id="open_preferences_center">Cookie Preferences</a>
+  </li>  
 </ul>
-    <div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
+    </div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+ <img src="images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png" alt="NVIDIA Inception Program" class="footer-nvidia-badge">
+  </li>  
+</ul>
+    </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">

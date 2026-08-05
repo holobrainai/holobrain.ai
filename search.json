@@ -1,31 +1,94 @@
 [
   {
-    "objectID": "private-ai-solutions.html",
-    "href": "private-ai-solutions.html",
-    "title": "Our Private AI Ecosystem",
+    "objectID": "faq.html",
+    "href": "faq.html",
+    "title": "Frequently Asked Questions",
     "section": "",
-    "text": "Our Private AI Ecosystem solves the fundamental problem with third-party APIs like OpenAI or Anthropic: they pose unacceptable risks for sensitive enterprise data. Your proprietary information, customer records, and strategic documents should never leave your controlled environment.\nWe deploy a complete, on-premise AI stack directly onto your infrastructure so you retain full sovereignty, compliance, and cost predictability."
+    "text": "Answers to common questions about the Holobrain Private AI Stack—from deployment and data sovereignty to costs, models, and timelines."
   },
   {
-    "objectID": "private-ai-solutions.html#what-we-deploy",
-    "href": "private-ai-solutions.html#what-we-deploy",
-    "title": "Our Private AI Ecosystem",
-    "section": "What We Deploy",
-    "text": "What We Deploy"
+    "objectID": "faq.html#are-the-private-ai-stack-llms-installed-on-servers-provided-by-holobrain",
+    "href": "faq.html#are-the-private-ai-stack-llms-installed-on-servers-provided-by-holobrain",
+    "title": "Frequently Asked Questions",
+    "section": "Are the Private AI stack LLMs installed on servers provided by Holobrain?",
+    "text": "Are the Private AI stack LLMs installed on servers provided by Holobrain?\n\nNo, the system is installed exclusively on your own servers to guarantee complete data sovereignty. You retain full ownership of the hardware, the data, and the deployment. You can choose to host the infrastructure in your own data center, a colocation facility, or with a trusted dedicated server provider. Regardless of your choice, we will guide you through the end-to-end hardware onboarding process."
   },
   {
-    "objectID": "private-ai-solutions.html#the-engagement-model",
-    "href": "private-ai-solutions.html#the-engagement-model",
-    "title": "Our Private AI Ecosystem",
-    "section": "The Engagement Model",
-    "text": "The Engagement Model\n\n\n01\nNeeds Assessment & Hardware Sizing\nWe analyze your workload, data volume, performance targets, and compliance requirements to recommend the right on-premise hardware and model mix.\n\n\n02\nRapid Deployment on Your Private Infrastructure\nOur engineers install the full stack (LLMs, chat UI, RAG, agents, monitoring) directly onto your servers or private cloud. Typically within days or a few weeks.\n\n\n03\nHandoff & Fixed-Price Billing\nYou receive complete documentation, admin training, and optional support. One fixed price. No usage-based token fees, ever."
+    "objectID": "faq.html#what-specific-llms-are-installed",
+    "href": "faq.html#what-specific-llms-are-installed",
+    "title": "Frequently Asked Questions",
+    "section": "What specific LLMs are installed?",
+    "text": "What specific LLMs are installed?\n\nWe select, configure, and install top-tier open-weights foundation models tailored to your specific use cases and available hardware. We utilize all major open-weights model families, including Llama, Qwen, Mistral, Gemma, and Falcon. Depending on your business requirements, we deploy various kinds of LLMs:\n\nLarge-scale text generation models for complex reasoning, coding, and writing.\nEmbedding models for highly accurate RAG (Retrieval-Augmented Generation) and enterprise search.\nMulti-modal and vision models (image-to-text) for processing and analyzing visual data.\n\nThese serve as the core reasoning engines of your system, keeping all data processing entirely in-house while providing capabilities comparable to major cloud AI platforms."
   },
   {
-    "objectID": "private-ai-solutions.html#ready-to-secure-your-ai-operations",
-    "href": "private-ai-solutions.html#ready-to-secure-your-ai-operations",
-    "title": "Our Private AI Ecosystem",
-    "section": "Ready to secure your AI operations?",
-    "text": "Ready to secure your AI operations?\nDiscuss Your Architecture"
+    "objectID": "faq.html#what-are-the-costs-related-to-implementing-the-holobrain-private-ai-stack",
+    "href": "faq.html#what-are-the-costs-related-to-implementing-the-holobrain-private-ai-stack",
+    "title": "Frequently Asked Questions",
+    "section": "What are the costs related to implementing the Holobrain Private AI Stack?",
+    "text": "What are the costs related to implementing the Holobrain Private AI Stack?\n\nWe deliver the implementation as a fixed-price, turnkey project, shifting your AI expenses to predictable capital expenditure (CapEx) rather than unpredictable, usage-based token fees. Because we utilize robust open-source components, there are no ongoing software licensing fees. Your fixed investment covers:\n\nEnterprise-Grade Kubernetes Infrastructure Deployment: This provides the robust foundation necessary to fully utilize and automatically scale your available server resources. This phase also includes the complete installation of our observability and traceability stack (such as Elasticsearch, Phoenix Arize, and Prometheus) to guarantee full oversight of security, performance, and model alignment.\nInstallation of All Software Components: We deploy the complete suite of open-source applications tailored to your needs. This includes intuitive chat interfaces, Enterprise RAG for secure document search across departments (such as R&D, legal, or finance), meeting transcription tools, and secure Internet-Fetcher tools. Thanks to our automated processes, this installation is usually the fastest phase of the project.\nDevelopment of custom ad-hoc agentic tools for your specific workflows (e.g., automated report generation from ERPs).\nComprehensive administrative and end-user training to ensure a smooth handoff and immediate productivity.\n\nWe strongly believe in empowering our customers to be truly independent from us. Our goal is to hand over a fully functional system that your team controls. We can “deploy and leave,” putting you entirely in the driver’s seat, or we can optionally provide ongoing support, maintenance, and feature updates for a flat recurring fee, depending strictly on your preference."
+  },
+  {
+    "objectID": "faq.html#what-are-open-weights-llm-models-and-why-use-them",
+    "href": "faq.html#what-are-open-weights-llm-models-and-why-use-them",
+    "title": "Frequently Asked Questions",
+    "section": "What are open-weights LLM models and why use them?",
+    "text": "What are open-weights LLM models and why use them?\n\nOpen-weights Large Language Models (LLMs) are highly advanced AI models whose core architecture and computational weights are publicly accessible. Major cloud AI platforms use proprietary models that require you to send your sensitive prompts and company data over the internet, creating critical security risks. Open-weights models, by contrast, can be deployed directly on your own infrastructure. This eliminates the risk of data leakage and vendor lock-in, ensuring 100% data privacy and operational control."
+  },
+  {
+    "objectID": "faq.html#can-the-system-be-integrated-with-our-existing-authentication-systems",
+    "href": "faq.html#can-the-system-be-integrated-with-our-existing-authentication-systems",
+    "title": "Frequently Asked Questions",
+    "section": "Can the system be integrated with our existing authentication systems?",
+    "text": "Can the system be integrated with our existing authentication systems?\n\nYes. The Private AI Stack is built on flexible, enterprise-grade infrastructure and can integrate seamlessly with your organization’s existing identity management and authentication systems, such as Active Directory, LDAP, OAuth, or SAML."
+  },
+  {
+    "objectID": "faq.html#how-long-does-the-project-implementation-take",
+    "href": "faq.html#how-long-does-the-project-implementation-take",
+    "title": "Frequently Asked Questions",
+    "section": "How long does the project implementation take?",
+    "text": "How long does the project implementation take?\n\nOur systems are typically deployed in weeks, not months. The overall timeline depends primarily on the initial phases: needs assessment, hardware procurement, and integration with your existing data sources. For an organization of about 100 employees, these preparatory steps generally take about one month. Once the hardware is provisioned, the actual infrastructure deployment is highly automated and completed within hours, followed by rigorous testing, AI evaluations, and team training.\n\n\nStill have questions?\nDiscuss Your Architecture"
+  },
+  {
+    "objectID": "privacy.html",
+    "href": "privacy.html",
+    "title": "Privacy Policy",
+    "section": "",
+    "text": "Holobrain is committed to protecting your privacy. We do not collect or transmit any of your enterprise data. All AI processing happens on your infrastructure."
+  },
+  {
+    "objectID": "privacy.html#website-analytics",
+    "href": "privacy.html#website-analytics",
+    "title": "Privacy Policy",
+    "section": "Website analytics",
+    "text": "Website analytics\nThis public website uses Google Analytics 4 to understand how visitors use our site (for example, pages viewed, referrer, and device or browser type). Analytics only runs if you accept cookies via the cookie consent banner. You can decline cookies and still browse the site; in that case, no analytics data is collected.\nFor questions regarding data handling during our engagement, please contact us directly.\nBack to Home"
+  },
+  {
+    "objectID": "index.html#shared-ai-vs.-your-private-ai",
+    "href": "index.html#shared-ai-vs.-your-private-ai",
+    "title": "Holobrain",
+    "section": "Shared AI vs. Your Private AI",
+    "text": "Shared AI vs. Your Private AI\n\n\nShared AI\n\nHigh risk of company data leakage, an unaffordable exposure\nUnpredictable token costs that scale with usage\nLoss of operational control to third-party providers\nHidden fees and vendor lock-in\n\n\n\nYour Private AI\n\nYour data never leaves your premises\nPredictable Capex with fixed-price deployments\n100% operational control on your infrastructure\nNo per-token surprises or recurring API fees"
+  },
+  {
+    "objectID": "index.html#our-key-pillars",
+    "href": "index.html#our-key-pillars",
+    "title": "Holobrain",
+    "section": "Our Key Pillars",
+    "text": "Our Key Pillars\n\n\nTotal Data Sovereignty\nPrivacy by design for highly regulated industries. Your hardware, your rules.\n\n\nReliable Open-Source Components\nYour system includes open-weights LLMs, diverse UIs, RAG, private APIs, meeting transcriptions and secure internet connectivity, powered by proven open-source components.\n\n\nRapid, Fixed-Price Deployment\nNo hidden fees, just the capabilities you actually need. Deployed in weeks, not months."
+  },
+  {
+    "objectID": "index.html#industries-we-protect",
+    "href": "index.html#industries-we-protect",
+    "title": "Holobrain",
+    "section": "Industries We Protect",
+    "text": "Industries We Protect\n\n\nPharmaceuticals & Biotech (R&D-focused)\n\n\nHealthcare & Life Sciences\n\n\nFinancial Services\n\n\nLegal & Professional Services\n\n\nManufacturing & Industrial\n\n\nCritical Infrastructure & Energy"
+  },
+  {
+    "objectID": "index.html#ready-to-make-your-ai-private",
+    "href": "index.html#ready-to-make-your-ai-private",
+    "title": "Holobrain",
+    "section": "Ready to make your AI private?",
+    "text": "Ready to make your AI private?\nDiscuss Your Architecture"
   },
   {
     "objectID": "about.html",
@@ -56,45 +119,31 @@
     "text": "Ready for a deeper discussion?\nSchedule a Technical Deep-Dive"
   },
   {
-    "objectID": "index.html#shared-ai-vs.-your-private-ai",
-    "href": "index.html#shared-ai-vs.-your-private-ai",
-    "title": "Holobrain",
-    "section": "Shared AI vs. Your Private AI",
-    "text": "Shared AI vs. Your Private AI\n\n\nShared AI\n\nHigh risk of company data leakage, an unaffordable exposure\nUnpredictable token costs that scale with usage\nLoss of operational control to third-party providers\nHidden fees and vendor lock-in\n\n\n\nYour Private AI\n\nYour data never leaves your premises\nPredictable Capex with fixed-price deployments\n100% operational control on your infrastructure\nNo per-token surprises or recurring API fees"
-  },
-  {
-    "objectID": "index.html#key-pillars",
-    "href": "index.html#key-pillars",
-    "title": "Holobrain",
-    "section": "Key Pillars",
-    "text": "Key Pillars\n\n\nTotal Data Sovereignty\nPrivacy by design for highly regulated industries. Your hardware, your rules.\n\n\nTailored Open-Source Components\nAI Chat, reliable LLMs, and privacy-preserving agentic tools built on proven open-source foundations.\n\n\nRapid, Fixed-Price Deployment\nNo hidden fees, just the capabilities you actually need. Deployed in weeks, not months."
-  },
-  {
-    "objectID": "index.html#industries-we-protect",
-    "href": "index.html#industries-we-protect",
-    "title": "Holobrain",
-    "section": "Industries We Protect",
-    "text": "Industries We Protect\n\n\nPharmaceuticals & Biotech (R&D-focused)\n\n\nHealthcare & Life Sciences\n\n\nFinancial Services\n\n\nLegal & Professional Services\n\n\nManufacturing & Industrial\n\n\nCritical Infrastructure & Energy"
-  },
-  {
-    "objectID": "index.html#ready-to-make-your-ai-private",
-    "href": "index.html#ready-to-make-your-ai-private",
-    "title": "Holobrain",
-    "section": "Ready to make your AI private?",
-    "text": "Ready to make your AI private?\nDiscuss Your Architecture"
-  },
-  {
-    "objectID": "privacy.html",
-    "href": "privacy.html",
-    "title": "Privacy Policy",
+    "objectID": "private-ai-stack.html",
+    "href": "private-ai-stack.html",
+    "title": "Our Private AI Stack",
     "section": "",
-    "text": "Holobrain is committed to protecting your privacy. We do not collect or transmit any of your enterprise data. All AI processing happens on your infrastructure."
+    "text": "Big AI platforms provide powerful features, but they charge based on usage tokens and introduce the critical risk of exposing your employees’ prompts and sensitive company data.\nOur Private AI Stack provides you with the same advanced capabilities as major cloud AI platforms, leveraged on reliable open-source components and advanced open-weights AI models.\nThe difference? Not a single byte of data ever leaves your environment. We ensure complete data privacy and sovereignty, scalability, enterprise-grade security and predictable, affordable costs."
   },
   {
-    "objectID": "privacy.html#website-analytics",
-    "href": "privacy.html#website-analytics",
-    "title": "Privacy Policy",
-    "section": "Website analytics",
-    "text": "Website analytics\nThis public website uses Google Analytics 4 to understand how visitors use our site (for example, pages viewed, referrer, and device or browser type). Analytics only runs if you accept cookies via the cookie consent banner. You can decline cookies and still browse the site; in that case, no analytics data is collected.\nFor questions regarding data handling during our engagement, please contact us directly.\nBack to Home"
+    "objectID": "private-ai-stack.html#core-capabilities-of-our-system",
+    "href": "private-ai-stack.html#core-capabilities-of-our-system",
+    "title": "Our Private AI Stack",
+    "section": "Core Capabilities of Our System",
+    "text": "Core Capabilities of Our System\n\n\nCurated Flexibility: We build your system using a highly tested list of open-source components (like Ragflow, Onyx.ai, Librechat, LiteLLM, vLLM and more) so you get exactly the tools you need.\nRobustness & Scalability: Powered by Kubernetes. In business terms, this means your AI infrastructure can automatically scale up during high-demand periods, self-heal if a process fails and maintain rigorous, enterprise-grade security.\nComplete Ownership: You own the hardware, the data and the deployment. We ensure you only pay for what you need."
+  },
+  {
+    "objectID": "private-ai-stack.html#the-private-ai-stack-components",
+    "href": "private-ai-stack.html#the-private-ai-stack-components",
+    "title": "Our Private AI Stack",
+    "section": "The Private AI Stack Components",
+    "text": "The Private AI Stack Components\n\n\nOpen-Weights LLMs\nWe select, configure and install top-tier open-weights foundation models such as Llama, Qwen and Mistral. These act as the powerful “brains” of your system, keeping advanced reasoning entirely in-house.\n\n\nApplications\nA suite of tested tools: LibreChat for an intuitive interface, buzz.xyz for collaboration and Anarlogs for meeting transcripts. We implement Ragflow and Onyx.ai for Enterprise Search and RAG (Retrieval-Augmented Generation). RAG allows the AI to securely read your siloed documents, giving you accurate, context-aware answers based strictly on your data.\n\n\nCustom & Secure Agents\nWe include our proprietary Internet-Fetcher—a tool that allows the AI to browse the web for real-time data without exposing any of your private prompt information. If open-source components don’t fit a specific need, we develop ad-hoc agentic tools (e.g., automated finance report generation directly from your ERP).\n\n\nMonitoring & Observability\nA comprehensive observability stack featuring Elasticsearch (logs), Phoenix Arize (detailed LLM tracing) and Prometheus (metrics). This guarantees full traceability of every request, response and agent behavior, giving you total oversight over security, performance and model alignment."
+  },
+  {
+    "objectID": "private-ai-stack.html#the-engagement-deployment-model",
+    "href": "private-ai-stack.html#the-engagement-deployment-model",
+    "title": "Our Private AI Stack",
+    "section": "The Engagement & Deployment Model",
+    "text": "The Engagement & Deployment Model\n\n\n01\nFeatures & Hardware Assessment\nWe select the exact mix of tested open-source components for your Private AI stack and determine if any custom, ad-hoc agentic apps need to be developed for your workflows. Concurrently, we perform a precise hardware sizing assessment to ensure high performance while avoiding unnecessary GPU costs.\n\n\n02\nServer Sourcing & Onboarding\nYour components run on your servers. Whether you host them in your own data center, a colocation facility, or with a trusted dedicated server provider (we can recommend our trusted partners), we assist you through the end-to-end hardware onboarding process.\n\n\n03\nInfrastructure Deployment & Data Loading\nWe deploy the Kubernetes infrastructure and install your selected AI components. We also manage the data loading process (such as ingesting your company documents into the RAG system). By the end of this phase, your Private AI environment is fully functional and ready to be tested.\n\n\n04\nExhaustive Testing & AI Evals\nWe conduct rigorous testing across all use cases with your real users. To ensure reliability and safety, hallucinations and inaccurate answers are actively prevented through comprehensive error analysis driven by advanced AI evaluation frameworks.\n\n\n05\nDocumentation & Training\nWe provide complete documentation for your new system. We conduct tailored training sessions for both your administrative teams and end-users, ensuring a smooth handoff and immediate productivity.\n\n\n\nReady to secure your AI operations?\nDiscuss Your Architecture"
   }
 ]
