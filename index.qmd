@@ -7,13 +7,9 @@ format:
 ---
 
 ::: {.hero}
-![](images/holobrain-logo-transparent.svg){.hero-logo alt="Holobrain"}
-
 # Enterprise AI. Zero Data Exposure.
 
-We deliver a complete, private AI ecosystem that includes open-weights LLMs, a chat interface, company knowledge base (RAG), automated AI agents tools and monitoring. All deployed on a fully scalable, highly secure infrastructure foundation on your own servers. 
-
-Guaranteed data sovereignty, zero token fees and a fixed-price implementation.
+To provide the capabilities of major AI platforms without the risk of exposing your company data, we deploy a complete, private AI system using reliable, industry-standard open-source components. Running directly on your own servers, this system guarantees data sovereignty and privacy, eliminates token fees and is delivered as a fixed-price implementation.
 
 [**Plan Your Private AI**](https://calendly.com/holobrain-ai){.btn .btn-primary .btn-lg}
 :::
@@ -41,7 +37,7 @@ Guaranteed data sovereignty, zero token fees and a fixed-price implementation.
 :::
 :::
 
-## Key Pillars
+## Our Key Pillars
 
 ::: {.pillars}
 ::: {.pillar}
@@ -51,9 +47,9 @@ Privacy by design for highly regulated industries. Your hardware, your rules.
 :::
 
 ::: {.pillar}
-### Tailored Open-Source Components
+### Reliable Open-Source Components {.text-center}
 
-AI Chat, reliable LLMs, and privacy-preserving agentic tools built on proven open-source foundations.
+Your system includes open-weights LLMs, diverse UIs, RAG, private APIs, meeting transcriptions and secure internet connectivity, powered by proven open-source components.
 :::
 
 ::: {.pillar}

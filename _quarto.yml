@@ -3,11 +3,13 @@ project:
   output-dir: _site
   resources:
     - CNAME
+    - images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png
   render:
     - index.qmd
     - about.qmd
     - privacy.qmd
-    - private-ai-solutions.qmd
+    - private-ai-stack.qmd
+    - faq.qmd
 
 website:
   title: "Holobrain"
@@ -15,15 +17,18 @@ website:
   google-analytics: "G-PBEP8VVQJX"
   cookie-consent: true
   navbar:
-    title: |
-      <span class="navbar-title-with-icon">
-        <img class="navbar-monoline-icon" src="/images/holobrain-icon-transparent.svg" alt="Holobrain" />
-      </span>
+    title: false
+    logo: false
     background: dark
     toggle: true
     left:
-      - text: "Private AI Solutions"
-        href: private-ai-solutions.qmd
+      - href: index.qmd
+        text: '<img src="images/holobrain-logo-transparent.svg" alt="Holobrain" class="navbar-menu-logo">'
+        aria-label: Holobrain
+      - text: "Private AI Stack"
+        href: private-ai-stack.qmd
+      - text: "FAQ"
+        href: faq.qmd
       - text: "About"
         href: about.qmd
     right:
@@ -31,12 +36,15 @@ website:
         href: "https://calendly.com/holobrain-ai"
   page-footer:
     background: dark
-    left: "© 2026 Holobrain. All rights reserved."
-    center:
+    left:
+      - text: "© 2026 Holobrain. All rights reserved."
       - text: "Privacy Policy"
         href: privacy.qmd
       - text: "Plan Your Private AI"
         href: "https://calendly.com/holobrain-ai"
+      - text: '<a href="#" id="open_preferences_center">Cookie Preferences</a>'
+    center:
+      - text: '<img src="images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png" alt="NVIDIA Inception Program" class="footer-nvidia-badge">'
     right:
       - icon: github
         href: https://github.com/holobrain-ai
@@ -55,5 +63,29 @@ format:
           <link rel="icon" href="/images/favicon.ico" sizes="any">
           <link rel="icon" href="/images/favicon-32x32.png" type="image/png" sizes="32x32">
           <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+          <script>
+          (function () {
+            function addNavbarNvidiaBadge() {
+              var navbar = document.querySelector(".navbar .navbar-container");
+              if (!navbar || navbar.querySelector(".navbar-center-badge")) return;
+              var wrap = document.createElement("div");
+              wrap.className = "navbar-center-badge";
+              var img = document.createElement("img");
+              var iconLink = document.querySelector('link[rel="icon"][type="image/svg+xml"]');
+              img.src = iconLink
+                ? iconLink.getAttribute("href").replace(/favicon\.svg$/, "holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png")
+                : "images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png";
+              img.alt = "NVIDIA Inception Program";
+              img.className = "navbar-nvidia-badge";
+              wrap.appendChild(img);
+              navbar.appendChild(wrap);
+            }
+            if (document.readyState === "loading") {
+              document.addEventListener("DOMContentLoaded", addNavbarNvidiaBadge);
+            } else {
+              addNavbarNvidiaBadge();
+            }
+          })();
+          </script>
 
 editor: visual

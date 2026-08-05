@@ -6,3 +6,5 @@ _site/
 /.quarto/
 .quarto-preview.pid
 .quarto-preview.log
+
+**/*.quarto_ipynb
