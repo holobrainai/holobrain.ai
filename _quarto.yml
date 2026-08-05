@@ -7,7 +7,7 @@ project:
     - index.qmd
     - about.qmd
     - privacy.qmd
-    - private-ai-solutions.qmd
+    - private-ai-stack.qmd
 
 website:
   title: "Holobrain"
@@ -15,15 +15,12 @@ website:
   google-analytics: "G-PBEP8VVQJX"
   cookie-consent: true
   navbar:
-    title: |
-      <span class="navbar-title-with-icon">
-        <img class="navbar-monoline-icon" src="/images/holobrain-icon-transparent.svg" alt="Holobrain" />
-      </span>
+    title: "Home"
     background: dark
     toggle: true
     left:
-      - text: "Private AI Solutions"
-        href: private-ai-solutions.qmd
+      - text: "Private AI Stack"
+        href: private-ai-stack.qmd
       - text: "About"
         href: about.qmd
     right:

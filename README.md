@@ -71,7 +71,7 @@ jobs:
 ## Pages
 
 - `/` - Home
-- `/solutions` - Private AI Solutions
+- `/private-ai-stack` - Private AI Stack
 - `/insights` - Insights & Resources (Quarto listing)
 - `/about` - About Holobrain
 - `/privacy` - Privacy Policy (placeholder)
