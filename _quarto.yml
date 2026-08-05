@@ -33,12 +33,15 @@ website:
         href: "https://calendly.com/holobrain-ai"
   page-footer:
     background: dark
-    left: "© 2026 Holobrain. All rights reserved."
-    center:
+    left:
+      - text: "© 2026 Holobrain. All rights reserved."
       - text: "Privacy Policy"
         href: privacy.qmd
       - text: "Plan Your Private AI"
         href: "https://calendly.com/holobrain-ai"
+      - text: '<a href="#" id="open_preferences_center">Cookie Preferences</a>'
+    center:
+      - text: '<img src="images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png" alt="NVIDIA Inception Program" class="footer-nvidia-badge">'
     right:
       - icon: github
         href: https://github.com/holobrain-ai

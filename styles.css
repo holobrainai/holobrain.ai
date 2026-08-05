@@ -26,6 +26,7 @@ p,
 .lead,
 li,
 .navbar,
+.footer,
 .page-footer,
 .btn,
 .card,
@@ -471,18 +472,64 @@ h1, h2, h3, h4, h5, h6,
 }
 
 /* Footer */
+.footer,
 .page-footer {
   border-top: 1px solid var(--border);
   color: var(--text-muted);
+  font-size: 0.8em;
 }
 
+.footer a,
 .page-footer a {
   color: var(--accent);
   text-decoration: none;
 }
 
+.footer a:hover,
 .page-footer a:hover {
   text-decoration: underline;
+}
+
+.nav-footer-left .footer-items {
+  display: block;
+}
+
+.nav-footer-left .footer-items .nav-item {
+  display: block;
+  margin: 0;
+  padding: 0.15rem 0;
+}
+
+.nav-footer-left .nav-link {
+  display: block;
+  padding: 0;
+}
+
+.nav-footer-left .nav-link p {
+  margin: 0;
+}
+
+.nav-footer-left #open_preferences_center {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.nav-footer-left #open_preferences_center:hover {
+  text-decoration: underline;
+}
+
+.footer-nvidia-badge {
+  display: block;
+  height: 4rem;
+  width: auto;
+  margin: 0;
+  vertical-align: middle;
+}
+
+@media (max-width: 991.98px) {
+  .footer-nvidia-badge {
+    height: 1.25rem;
+  }
 }
 
 /* Buttons */
