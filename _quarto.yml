@@ -9,6 +9,7 @@ project:
     - about.qmd
     - privacy.qmd
     - private-ai-stack.qmd
+    - faq.qmd
 
 website:
   title: "Holobrain"
@@ -26,6 +27,8 @@ website:
         aria-label: Holobrain
       - text: "Private AI Stack"
         href: private-ai-stack.qmd
+      - text: "FAQ"
+        href: faq.qmd
       - text: "About"
         href: about.qmd
     right:
