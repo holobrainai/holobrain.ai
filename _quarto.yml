@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
     - CNAME
+    - images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png
   render:
     - index.qmd
     - about.qmd
@@ -15,11 +16,15 @@ website:
   google-analytics: "G-PBEP8VVQJX"
   cookie-consent: true
   navbar:
-    title: "Home"
+    title: false
+    logo: false
     background: dark
     toggle: true
     left:
-      - text: "Private AI Stack"
+      - href: index.qmd
+        text: '<img src="images/holobrain-logo-transparent.svg" alt="Holobrain" class="navbar-menu-logo">'
+        aria-label: Holobrain
+      - text: "Private AI Solutions"
         href: private-ai-stack.qmd
       - text: "About"
         href: about.qmd
@@ -52,5 +57,29 @@ format:
           <link rel="icon" href="/images/favicon.ico" sizes="any">
           <link rel="icon" href="/images/favicon-32x32.png" type="image/png" sizes="32x32">
           <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+          <script>
+          (function () {
+            function addNavbarNvidiaBadge() {
+              var navbar = document.querySelector(".navbar .navbar-container");
+              if (!navbar || navbar.querySelector(".navbar-center-badge")) return;
+              var wrap = document.createElement("div");
+              wrap.className = "navbar-center-badge";
+              var img = document.createElement("img");
+              var iconLink = document.querySelector('link[rel="icon"][type="image/svg+xml"]');
+              img.src = iconLink
+                ? iconLink.getAttribute("href").replace(/favicon\.svg$/, "holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png")
+                : "images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png";
+              img.alt = "NVIDIA Inception Program";
+              img.className = "navbar-nvidia-badge";
+              wrap.appendChild(img);
+              navbar.appendChild(wrap);
+            }
+            if (document.readyState === "loading") {
+              document.addEventListener("DOMContentLoaded", addNavbarNvidiaBadge);
+            } else {
+              addNavbarNvidiaBadge();
+            }
+          })();
+          </script>
 
 editor: visual

@@ -51,9 +51,20 @@ h1, h2, h3, h4, h5, h6,
 /* Navbar */
 .navbar {
   border-bottom: 1px solid var(--border);
+  overflow: visible;
+}
+
+#quarto-header > nav {
+  overflow: visible;
 }
 
 .navbar .navbar-container {
+  align-items: center;
+  position: relative;
+}
+
+.navbar .navbar-center-badge {
+  display: flex;
   align-items: center;
 }
 
@@ -62,15 +73,113 @@ h1, h2, h3, h4, h5, h6,
   align-items: center;
 }
 
+.navbar .navbar-nav {
+  align-items: center;
+}
+
+.navbar .nav-item:not(.compact) {
+  padding-top: 0;
+}
+
+.navbar .nav-link .navbar-menu-logo {
+  display: block;
+  height: 2.5rem;
+  width: auto;
+  max-width: none;
+  flex-shrink: 0;
+  margin: 0;
+  transform: translateY(-0.12rem);
+}
+
+.navbar .navbar-nav.me-auto .nav-item:first-child .menu-text {
+  line-height: 0;
+  display: flex;
+  align-items: center;
+}
+
+.navbar .navbar-nav.me-auto .nav-item:first-child {
+  flex-shrink: 0;
+}
+
+.navbar .navbar-nav.me-auto .nav-item:first-child .nav-link {
+  padding-right: 0.85rem;
+  overflow: visible;
+  max-width: none;
+}
+
+@media (min-width: 992px) {
+  .navbar .navbar-nav.navbar-nav-scroll {
+    overflow: visible;
+  }
+}
+
+.navbar .navbar-collapse {
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .navbar .navbar-container {
+    position: relative;
+    align-items: center;
+  }
+
+  .navbar .navbar-center-badge {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    z-index: 5;
+    pointer-events: none;
+    line-height: 0;
+  }
+
+  .navbar .navbar-collapse {
+    flex: 1 1 auto;
+    width: 100%;
+    align-items: center;
+  }
+}
+
+.navbar-nvidia-badge {
+  display: block;
+  height: 4rem;
+  width: auto;
+  margin: 0;
+  vertical-align: middle;
+}
+
+@media (max-width: 991.98px) {
+  .navbar .nav-link .navbar-menu-logo {
+    height: 2rem;
+    transform: translateY(-0.08rem);
+  }
+
+  .navbar-nvidia-badge {
+    height: 1.25rem;
+  }
+
+  .navbar .navbar-center-badge {
+    display: none;
+  }
+}
+
 .navbar-title-with-icon {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
 }
 
+.navbar .nav-link .menu-text {
+  display: flex;
+  align-items: center;
+  line-height: 1.2;
+}
+
 .navbar .navbar-brand {
   display: flex;
   align-items: center;
+  overflow: visible;
   padding-top: var(--bs-navbar-padding-y);
   padding-bottom: var(--bs-navbar-padding-y);
   line-height: 1;
@@ -92,6 +201,7 @@ h1, h2, h3, h4, h5, h6,
 .navbar .nav-link {
   display: flex;
   align-items: center;
+  line-height: 1.2;
   color: var(--text) !important;
   font-weight: 500;
 }
@@ -125,13 +235,6 @@ h1, h2, h3, h4, h5, h6,
 .hero {
   padding: 2.5rem 0 3rem;
   text-align: center;
-}
-
-.hero-logo {
-  display: block;
-  height: 101px;
-  width: auto;
-  margin: 0 auto 1.75rem;
 }
 
 .hero h1 {

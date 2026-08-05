@@ -7,8 +7,6 @@ format:
 ---
 
 ::: {.hero}
-![](images/holobrain-logo-transparent.svg){.hero-logo alt="Holobrain"}
-
 # Enterprise AI. Zero Data Exposure.
 
 To provide the capabilities of major AI platforms without the risk of exposing your company data, we deploy a complete, private AI system using reliable, industry-standard open-source components. Running directly on your own servers, this system guarantees data sovereignty and privacy, eliminates token fees and is delivered as a fixed-price implementation.
