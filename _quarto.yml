@@ -24,7 +24,7 @@ website:
       - href: index.qmd
         text: '<img src="images/holobrain-logo-transparent.svg" alt="Holobrain" class="navbar-menu-logo">'
         aria-label: Holobrain
-      - text: "Private AI Solutions"
+      - text: "Private AI Stack"
         href: private-ai-stack.qmd
       - text: "About"
         href: about.qmd
