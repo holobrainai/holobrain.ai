@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "posts/nvidia-inception.html",
+    "href": "posts/nvidia-inception.html",
+    "title": "Holobrain Joins NVIDIA Inception",
+    "section": "",
+    "text": "Holobrain has been accepted into NVIDIA’s Inception program.\nInception is NVIDIA’s program for AI and technology startups. Acceptance is selective. Members gain access to developer tools, technical training through the Deep Learning Institute, preferred pricing on selected hardware and software, partner offers, and exposure to NVIDIA’s investor network. The program currently includes companies working on accelerated computing and AI.\nFor us, this is a practical step. We build private, on-premise AI systems that run entirely on the customers’ own servers using open-source components. Data never leaves the premises. That focus on data sovereignty and production reliability is central to what we do for regulated industries. Access to NVIDIA’s tools, training, and technical resources helps us keep improving the performance and efficiency of those deployments.\nThis sits as one more concrete milestone in the company’s path. We started with a clear problem: organizations that need enterprise-grade AI without exposing their data. Membership in Inception is simply another resource we can draw on as we continue that work."
+  },
+  {
     "objectID": "faq.html",
     "href": "faq.html",
     "title": "Frequently Asked Questions",
@@ -145,5 +152,12 @@
     "title": "Our Private AI Stack",
     "section": "The Engagement & Deployment Model",
     "text": "The Engagement & Deployment Model\n\n\n01\nFeatures & Hardware Assessment\nWe select the exact mix of tested open-source components for your Private AI stack and determine if any custom, ad-hoc agentic apps need to be developed for your workflows. Concurrently, we perform a precise hardware sizing assessment to ensure high performance while avoiding unnecessary GPU costs.\n\n\n02\nServer Sourcing & Onboarding\nYour components run on your servers. Whether you host them in your own data center, a colocation facility, or with a trusted dedicated server provider (we can recommend our trusted partners), we assist you through the end-to-end hardware onboarding process.\n\n\n03\nInfrastructure Deployment & Data Loading\nWe deploy the Kubernetes infrastructure and install your selected AI components. We also manage the data loading process (such as ingesting your company documents into the RAG system). By the end of this phase, your Private AI environment is fully functional and ready to be tested.\n\n\n04\nExhaustive Testing & AI Evals\nWe conduct rigorous testing across all use cases with your real users. To ensure reliability and safety, hallucinations and inaccurate answers are actively prevented through comprehensive error analysis driven by advanced AI evaluation frameworks.\n\n\n05\nDocumentation & Training\nWe provide complete documentation for your new system. We conduct tailored training sessions for both your administrative teams and end-users, ensuring a smooth handoff and immediate productivity.\n\n\n\nReady to secure your AI operations?\nDiscuss Your Architecture"
+  },
+  {
+    "objectID": "resources/index.html",
+    "href": "resources/index.html",
+    "title": "Resources",
+    "section": "",
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nHolobrain Joins NVIDIA Inception\n\n\n\nCompany News\n\n\n\nHolobrain has been accepted into NVIDIA’s Inception program, strengthening our work on private, on-premise AI for regulated industries.\n\n\n\nPablo G Baretto\n\n\nAug 10, 2026\n\n\n\n\n\n\nNo matching items"
   }
 ]
