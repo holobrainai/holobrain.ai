@@ -10,6 +10,8 @@ project:
     - privacy.qmd
     - private-ai-stack.qmd
     - faq.qmd
+    - resources/index.qmd
+    - posts/*.qmd
 
 website:
   title: "Holobrain"
@@ -23,10 +25,12 @@ website:
     toggle: true
     left:
       - href: index.qmd
-        text: '<img src="images/holobrain-logo-transparent.svg" alt="Holobrain" class="navbar-menu-logo">'
+        text: '<img src="/images/holobrain-logo-transparent.svg" alt="Holobrain" class="navbar-menu-logo">'
         aria-label: Holobrain
       - text: "Private AI Stack"
         href: private-ai-stack.qmd
+      - text: "Resources"
+        href: /resources/
       - text: "FAQ"
         href: faq.qmd
       - text: "About"
@@ -44,7 +48,7 @@ website:
         href: "https://calendly.com/holobrain-ai"
       - text: '<a href="#" id="open_preferences_center">Cookie Preferences</a>'
     center:
-      - text: '<img src="images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png" alt="NVIDIA Inception Program" class="footer-nvidia-badge">'
+      - text: '<img src="/images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png" alt="NVIDIA Inception Program" class="footer-nvidia-badge">'
     right:
       - icon: github
         href: https://github.com/holobrain-ai
@@ -74,7 +78,7 @@ format:
               var iconLink = document.querySelector('link[rel="icon"][type="image/svg+xml"]');
               img.src = iconLink
                 ? iconLink.getAttribute("href").replace(/favicon\.svg$/, "holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png")
-                : "images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png";
+                : "/images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png";
               img.alt = "NVIDIA Inception Program";
               img.className = "navbar-nvidia-badge";
               wrap.appendChild(img);
