@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: _site
+  post-render: scripts/fix-clean-urls.py
   resources:
     - CNAME
     - images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png
@@ -15,7 +16,10 @@ project:
 
 website:
   title: "Holobrain"
+  description: "Enterprise private AI systems deployed on your infrastructure — data sovereignty, open-source stack, fixed-price implementation."
   site-url: https://holobrain.ai
+  llms-txt: true
+  open-graph: true
   google-analytics: "G-PBEP8VVQJX"
   cookie-consent: true
   navbar:
