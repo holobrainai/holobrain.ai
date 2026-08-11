@@ -1,0 +1,13 @@
+# Holobrain
+
+> Enterprise private AI systems deployed on your infrastructure — data sovereignty, open-source stack, fixed-price implementation.
+
+## Pages
+
+- [Holobrain Joins NVIDIA Inception](https://holobrain.ai/posts/nvidia-inception.llms.md)
+- [Frequently Asked Questions](https://holobrain.ai/faq.llms.md)
+- [Privacy Policy](https://holobrain.ai/privacy.llms.md)
+- [Holobrain](https://holobrain.ai/index.llms.md)
+- [The People Behind Private, Production-Grade AI](https://holobrain.ai/about.llms.md)
+- [Our Private AI Stack](https://holobrain.ai/private-ai-stack.llms.md)
+- [Resources](https://holobrain.ai/resources/index.llms.md)
