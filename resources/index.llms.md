@@ -6,7 +6,7 @@ Perspectives on data sovereignty, private LLMs, and open-source enterprise AI.
 
 ##### Does your company need a private AI stack? A decision guide
 
-A practical guide for mid-market companies choosing between shared, private, and hybrid AI: what each option costs, what data control looks like in practice, and where each…
+A guide for mid-market companies choosing between shared, private, and hybrid AI: CapEx versus OpEx, what data control looks like day to day, and when each option fits.
 
 Pablo G Baretto
 

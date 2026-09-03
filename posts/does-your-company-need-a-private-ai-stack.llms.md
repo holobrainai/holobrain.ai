@@ -2,7 +2,7 @@
 
 Private AI
 
-A practical guide for mid-market companies choosing between shared, private, and hybrid AI: what each option costs, what data control looks like in practice, and where each one actually makes sense.
+A guide for mid-market companies choosing between shared, private, and hybrid AI: CapEx versus OpEx, what data control looks like day to day, and when each option fits.
 
 Author
 
