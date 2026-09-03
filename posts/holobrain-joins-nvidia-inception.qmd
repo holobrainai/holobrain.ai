@@ -1,0 +1,49 @@
+---
+title: "Holobrain Joins NVIDIA Inception"
+canonical-url: "https://holobrain.ai/posts/holobrain-joins-nvidia-inception"
+description: "Holobrain has been accepted into NVIDIA’s Inception program, strengthening our work on private, on-premise AI for regulated industries."
+date: 2026-08-10
+categories: [Company News]
+author: "Pablo G Baretto"
+image: ../images/nvidia-inception-thumbnail.png
+include-in-header:
+  - text: |
+      <meta name="keywords" content="Holobrain, NVIDIA Inception, private AI, on-premise AI, data sovereignty, regulated industries, AI startup">
+      <meta name="robots" content="index, follow">
+      <meta property="og:type" content="article">
+      <meta property="article:published_time" content="2026-08-10">
+      <meta property="article:author" content="Pablo G Baretto">
+      <meta property="article:tag" content="Company News">
+      <meta name="twitter:card" content="summary_large_image">
+      <meta name="twitter:title" content="Holobrain Joins NVIDIA Inception">
+      <meta name="twitter:description" content="Holobrain has been accepted into NVIDIA’s Inception program, strengthening our work on private, on-premise AI for regulated industries.">
+      <meta name="twitter:image" content="https://holobrain.ai/images/nvidia-inception-thumbnail.png">
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Holobrain Joins NVIDIA Inception",
+        "description": "Holobrain has been accepted into NVIDIA’s Inception program, strengthening our work on private, on-premise AI for regulated industries.",
+        "author": { "@type": "Person", "name": "Pablo G Baretto" },
+        "datePublished": "2026-08-10",
+        "image": "https://holobrain.ai/images/nvidia-inception-thumbnail.png",
+        "url": "https://holobrain.ai/posts/holobrain-joins-nvidia-inception",
+        "publisher": { "@type": "Organization", "name": "Holobrain", "url": "https://holobrain.ai" },
+        "keywords": ["Holobrain", "NVIDIA Inception", "private AI", "on-premise AI", "data sovereignty", "regulated industries"]
+      }
+      </script>
+---
+
+::: {.partner-logo-row}
+![](../images/holobrain-logo-transparent.svg){.partner-logo .holobrain-partner-logo alt="Holobrain"}
+
+![](../images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png){.partner-logo .nvidia-inception-logo alt="NVIDIA Inception Program"}
+:::
+
+Holobrain has been accepted into NVIDIA’s Inception program.
+
+Inception is NVIDIA’s program for AI and technology startups. Acceptance is selective. Members gain access to developer tools, technical training through the Deep Learning Institute, preferred pricing on selected hardware and software, partner offers, and exposure to NVIDIA’s investor network. The program currently includes companies working on accelerated computing and AI.
+
+For us, this is a practical step. We build private, on-premise AI systems that run entirely on the customers’ own servers using open-source components. Data never leaves the premises. That focus on data sovereignty and production reliability is central to what we do for regulated industries. Access to NVIDIA’s tools, training, and technical resources helps us keep improving the performance and efficiency of those deployments.
+
+This sits as one more concrete milestone in the company’s path. We started with a clear problem: organizations that need enterprise-grade AI without exposing their data. Membership in Inception is simply another resource we can draw on as we continue that work.
