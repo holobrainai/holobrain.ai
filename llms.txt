@@ -4,10 +4,11 @@
 
 ## Pages
 
-- [Holobrain Joins NVIDIA Inception](https://holobrain.ai/posts/nvidia-inception.llms.md)
-- [Frequently Asked Questions](https://holobrain.ai/faq.llms.md)
-- [Privacy Policy](https://holobrain.ai/privacy.llms.md)
-- [Holobrain](https://holobrain.ai/index.llms.md)
-- [The People Behind Private, Production-Grade AI](https://holobrain.ai/about.llms.md)
-- [Our Private AI Stack](https://holobrain.ai/private-ai-stack.llms.md)
+- [Holobrain Joins NVIDIA Inception](https://holobrain.ai/posts/holobrain-joins-nvidia-inception.llms.md)
 - [Resources](https://holobrain.ai/resources/index.llms.md)
+- [Our Private AI Stack](https://holobrain.ai/private-ai-stack.llms.md)
+- [The People Behind Private, Production-Grade AI](https://holobrain.ai/about.llms.md)
+- [Holobrain](https://holobrain.ai/index.llms.md)
+- [Privacy Policy](https://holobrain.ai/privacy.llms.md)
+- [Frequently Asked Questions](https://holobrain.ai/faq.llms.md)
+- [Does your company need a private AI stack? A decision guide](https://holobrain.ai/posts/does-your-company-need-a-private-ai-stack.llms.md)

@@ -873,3 +873,28 @@ section, .hero, .comparison-grid, .pillars, .industries, .engagement-steps, .faq
     height: 3.75rem;
   }
 }
+
+/* Blog post diagrams — light sketches on the dark theme */
+article figure,
+article .quarto-figure,
+article .figure {
+  margin: 2rem 0;
+}
+
+article figure img,
+article .quarto-figure img,
+article .figure img {
+  border-radius: 12px;
+  background: #f4f1ea;
+  padding: 0.75rem;
+  max-width: 100%;
+  height: auto;
+}
+
+article figcaption,
+article .figure-caption,
+article .quarto-float-caption {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 0.75rem;
+}

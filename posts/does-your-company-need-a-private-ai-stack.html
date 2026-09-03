@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Pablo G Baretto">
+<meta name="dcterms.date" content="2026-09-03">
+<meta name="description" content="A practical guide for mid-market companies choosing between shared, private, and hybrid AI: what each option costs, what data control looks like in practice, and where each one actually makes sense.">
+
+<title>Does your company need a private AI stack? A decision guide – Holobrain</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/cookie-consent/cookie-consent.js"></script>
+<link href="../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-fcb8c6b445e67cdc97d4446d2fdb9e82.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-PBEP8VVQJX"></script>
+
+<script type="text/plain" cookie-consent="tracking">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-PBEP8VVQJX', { 'anonymize_ip': true});
+</script>
+
+<script type="text/javascript" charset="UTF-8">
+document.addEventListener('DOMContentLoaded', function () {
+cookieconsent.run({
+  "notice_banner_type":"simple",
+  "consent_type":"express",
+  "palette":"light",
+  "language":"en",
+  "page_load_consent_levels":["strictly-necessary"],
+  "notice_banner_reject_button_hide":false,
+  "preferences_center_close_button_hide":false,
+  "website_name":""
+  ,
+"language":"en"
+  });
+});
+</script> 
+  
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../images/favicon.ico" sizes="any">
+<link rel="icon" href="../images/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<script>
+(function () {
+  function addNavbarNvidiaBadge() {
+    var navbar = document.querySelector(".navbar .navbar-container");
+    if (!navbar || navbar.querySelector(".navbar-center-badge")) return;
+    var wrap = document.createElement("div");
+    wrap.className = "navbar-center-badge";
+    var img = document.createElement("img");
+    var iconLink = document.querySelector('link[rel="icon"][type="image/svg+xml"]');
+    img.src = iconLink
+      ? iconLink.getAttribute("href").replace(/favicon\.svg$/, "holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png")
+      : "/images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png";
+    img.alt = "NVIDIA Inception Program";
+    img.className = "navbar-nvidia-badge";
+    wrap.appendChild(img);
+    navbar.appendChild(wrap);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", addNavbarNvidiaBadge);
+  } else {
+    addNavbarNvidiaBadge();
+  }
+})();
+</script>
+<meta name="keywords" content="private AI stack, shared AI, hybrid AI, enterprise AI, data sovereignty, GDPR, HIPAA, open-weights models, mid-market AI, on-premise AI">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-09-03">
+<meta property="article:author" content="Pablo G Baretto">
+<meta property="article:tag" content="Private AI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Does your company need a private AI stack? A decision guide – Holobrain">
+<meta name="twitter:description" content="A practical guide for mid-market companies choosing between shared, private, and hybrid AI: what each option costs, what data control looks like in practice, and where each one actually makes sense.">
+<meta name="twitter:image" content="https://holobrain.ai/images/private_ai_shared_ai_tradeoff.jpeg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Does your company need a private AI stack? A decision guide",
+  "description": "A practical guide for mid-market companies choosing between shared, private, and hybrid AI: what each option costs, what data control looks like in practice, and where each one actually makes sense.",
+  "author": { "@type": "Person", "name": "Pablo G Baretto" },
+  "datePublished": "2026-09-03",
+  "image": "https://holobrain.ai/images/private_ai_shared_ai_tradeoff.jpeg",
+  "url": "https://holobrain.ai/posts/does-your-company-need-a-private-ai-stack",
+  "publisher": { "@type": "Organization", "name": "Holobrain", "url": "https://holobrain.ai" },
+  "keywords": ["private AI", "shared AI", "hybrid AI", "data sovereignty", "enterprise AI", "GDPR", "HIPAA", "open-weights models", "mid-market AI", "on-premise AI"]
+}
+</script>
+
+
+<link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="Does your company need a private AI stack? A decision guide – Holobrain">
+<meta property="og:description" content="A practical guide for mid-market companies choosing between shared, private, and hybrid AI: what each option costs, what data control looks like in practice, and where each one actually makes sense.">
+<meta property="og:image" content="https://holobrain.ai/images/private_ai_shared_ai_tradeoff.jpeg">
+<meta property="og:site_name" content="Holobrain">
+<meta property="og:image:alt" content="Balance scale comparing total cost of ownership and capabilities against the risk of exposing sensitive data.">
+<link rel="canonical" href="https://holobrain.ai/posts/does-your-company-need-a-private-ai-stack">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text"><img src="../images/holobrain-logo-transparent.svg" alt="Holobrain" class="navbar-menu-logo"></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../private-ai-stack.html"> 
+<span class="menu-text">Private AI Stack</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../resources/"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../faq.html"> 
+<span class="menu-text">FAQ</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://calendly.com/holobrain-ai"> 
+<span class="menu-text">Plan Your Private AI</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#what-is-an-ai-stack" id="toc-what-is-an-ai-stack" class="nav-link active" data-scroll-target="#what-is-an-ai-stack">What is an AI stack?</a></li>
+  <li><a href="#shared-ai-vs.-private-ai" id="toc-shared-ai-vs.-private-ai" class="nav-link" data-scroll-target="#shared-ai-vs.-private-ai">Shared AI vs.&nbsp;private AI</a></li>
+  <li><a href="#why-some-companies-choose-a-private-ai-stack" id="toc-why-some-companies-choose-a-private-ai-stack" class="nav-link" data-scroll-target="#why-some-companies-choose-a-private-ai-stack">Why some companies choose a private AI stack</a></li>
+  <li><a href="#when-companies-do-not-need-it" id="toc-when-companies-do-not-need-it" class="nav-link" data-scroll-target="#when-companies-do-not-need-it">When companies do not need it</a></li>
+  <li><a href="#hybrid-deployments" id="toc-hybrid-deployments" class="nav-link" data-scroll-target="#hybrid-deployments">Hybrid deployments</a></li>
+  <li><a href="#unsure-if-your-company-needs-a-private-ai-stack" id="toc-unsure-if-your-company-needs-a-private-ai-stack" class="nav-link" data-scroll-target="#unsure-if-your-company-needs-a-private-ai-stack">Unsure if your company needs a private AI stack?</a></li>
+  <li><a href="#need-a-real-answer-on-whether-a-private-ai-stack-is-worth-it-for-your-company" id="toc-need-a-real-answer-on-whether-a-private-ai-stack-is-worth-it-for-your-company" class="nav-link" data-scroll-target="#need-a-real-answer-on-whether-a-private-ai-stack-is-worth-it-for-your-company">Need a real answer on whether a private AI stack is worth it for your company?</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Does your company need a private AI stack? A decision guide</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">Private AI</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    A practical guide for mid-market companies choosing between shared, private, and hybrid AI: what each option costs, what data control looks like in practice, and where each one actually makes sense.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Pablo G Baretto </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">September 3, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>TL;DR:</strong> Choosing between a shared AI stack and a private one comes down to a trade-off: access to frontier models and lower upfront costs on one side, tighter control over sensitive data on the other. Companies in regulated industries or handling proprietary data tend to go private: it keeps them compliant, gives staff a sanctioned alternative to personal ChatGPT accounts, and makes infrastructure costs more predictable. Shared AI is still the right starting point for lean IT teams, sporadic workloads, or early prototyping where speed and pay-per-token pricing matter more than control. A hybrid setup is a common middle ground: shared models handle generic, low-risk queries, while sensitive data stays on privately managed infrastructure.</p>
+<section id="what-is-an-ai-stack" class="level2">
+<h2 class="anchored" data-anchor-id="what-is-an-ai-stack">What is an AI stack?</h2>
+<p>When you sit in front of ChatGPT, Claude, or any other major AI chatbot and submit a prompt such as “Analyze this sales CSV and tell me which products or regions are underperforming this quarter,” your request does not go straight into the LLM. It travels through a stack of components:</p>
+<ul>
+<li>Application / interface: the chat UI or app where the user submits the prompt and later sees the answer.</li>
+<li>Safety and access control: confirms who the user is, what they may use, and whether the request violates policy.</li>
+<li>Orchestration / agents: interprets the request, plans steps, and decides which data, tools, and models to use.</li>
+<li>Integrations: reaches business systems (file systems, ERP, CRM, internal APIs) when live records are needed.</li>
+<li>Data: pulls the relevant files, databases, warehouses, and retrieved company knowledge (for example the sales CSV).</li>
+<li>Tools: runs helpers such as a CSV parser, code execution, search, or a calculator.</li>
+<li>Models: sends the prepared context to the LLM and any supporting models (embeddings, routing, specialists).</li>
+<li>Hardware / infrastructure: GPUs, CPUs, storage, and networking that actually execute those steps.</li>
+<li>Observability: logs traces, cost, quality, and feedback so the run can be audited and improved.</li>
+</ul>
+<p>An AI stack is the complete set of components needed to make AI useful for your company. The AI model (LLM) is only one of those components.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/AI_stack_components.jpeg" class="img-fluid figure-img" alt="Hand-drawn diagram of an AI stack: application, safety, orchestration, integrations, data, tools, models, hardware, and observability."></p>
+<figcaption>The nine layers of an AI stack, from the chat interface down to hardware and observability.</figcaption>
+</figure>
+</div>
+</section>
+<section id="shared-ai-vs.-private-ai" class="level2">
+<h2 class="anchored" data-anchor-id="shared-ai-vs.-private-ai">Shared AI vs.&nbsp;private AI</h2>
+<p>Privacy, for an AI stack, means that your most sensitive data, at least, is processed and stored only inside technical components that your company manages completely. That means that all the listed layers, from application and interface through hardware and infrastructure, run under the control of your company only.</p>
+<p>A shared AI environment is one in which at least the LLM that your company uses is also used by other companies and individuals. Major AI brands such as OpenAI (ChatGPT), Anthropic (Claude), Google (Gemini), and xAI (Grok) have enormous computing resources, which lets them provide a few instances of their AI stack to millions of users. In a shared AI environment, the AI models and many other components of the stack run on infrastructure that the AI providers manage.</p>
+<p>Both approaches, shared AI and private AI, have their benefits and disadvantages. Using shared AI usually offers rapid setup and access to the most capable models (known as frontier models). These services are typically billed based on token usage as an Operational Expenditure (OpEx), meaning that your company pays only for the tokens it actually uses. When using shared AI, your company can sign business or enterprise agreements with AI providers to use their services under a legally binding contractual framework. This prevents providers from storing your data or using it to train their models, typically subject to specific conditions. As a result, your company’s data remains legally protected. As of September 2026:</p>
+<ul>
+<li>OpenAI: Does not train on business or API data by default. Zero Data Retention (ZDR) is available for eligible API customers, as stated <a href="https://openai.com/business-data/">here</a>.</li>
+<li>Anthropic: Commercial products and APIs do not train on customer data by default. ZDR is available upon approval, though some newer “covered” models require short-term data retention for safety purposes, as stated <a href="https://privacy.claude.com/en/articles/8956058-i-have-a-zero-data-retention-agreement-with-anthropic-what-products-does-it-apply-to">here</a>.</li>
+<li>xAI: Enterprise and API terms state there is no training on business inputs or outputs. Data is retained for 30 days unless ZDR is implemented, as stated <a href="https://docs.x.ai/developers/faq/security">here</a>.</li>
+</ul>
+<p>When your company implements a private AI stack, the setup and operational costs are usually higher than with the shared AI option. Your private AI stack will also likely use open-weights models that can be downloaded and installed on your company servers without paying any fee to the manufacturer. Open-weights models can have frontier-grade capabilities, but running models with frontier-grade capabilities requires huge and expensive hardware resources (GPU servers). The AI use cases commonly needed by a mid-size company, such as workflow automations or interactions with the chatbot and agentic tools, do not necessarily require frontier-grade capabilities. Accurate text generation, image-to-text, and agentic reasoning are usually sufficient, meaning that the hardware costs needed to run the AI models (LLMs) are manageable.</p>
+</section>
+<section id="why-some-companies-choose-a-private-ai-stack" class="level2">
+<h2 class="anchored" data-anchor-id="why-some-companies-choose-a-private-ai-stack">Why some companies choose a private AI stack</h2>
+<p>Most mid-market companies that decide to implement AI start using shared AI services. There is no hardware to provision, the stack can use frontier-model capabilities quickly, and usage is billed as OpEx. That combination is an attractive way to reduce the time-to-value of AI. After they find AI useful, whether they keep using shared AI depends on what they consider an acceptable trade-off between costs and capabilities on one side and the risk of exposing sensitive data on the other.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/private_ai_shared_ai_tradeoff.jpeg" class="img-fluid figure-img" alt="Hand-drawn balance scale showing the trade-off between TCO and capabilities on one side and the risk of exposing sensitive data on the other."></p>
+<figcaption>A balance scale comparing total cost of ownership and capabilities against the risk of exposing sensitive data.</figcaption>
+</figure>
+</div>
+<p>Mid-market companies handle a lot of operational data: contracts, tickets, customer records, pricing, financial records, and R&amp;D, legal, or marketing documents. In my experience, they find valuable AI use cases around those entities, such as integration with email, meeting transcriptions, knowledge base consultation through Retrieval Augmented Generation (RAG), and workflow automations such as customer support, finance report generation, and outbound marketing. The reasons for considering a private AI stack, from what I have observed, are tied to the industry they belong to. Companies in biotechnology, finance, healthcare, and legal are very sensitive to regulations and to where their data is processed and stored. These are the most common reasons mid-market companies choose private AI over shared AI:</p>
+<section id="data-control" class="level3">
+<h3 class="anchored" data-anchor-id="data-control">Data control</h3>
+<p>Companies in highly sensitive industries prefer not to send high-value internal data, such as R&amp;D documents, CRM records, contracts, policies, and pricing, to shared AI. Logging, access, retention, and changing terms create legal and security risks that teams cannot comfortably accept. Mid-market companies face the same GDPR, HIPAA, and other regulations as enterprises, without the same compliance machinery. A private AI stack avoids data exposure.</p>
+<p>Shadow AI, meaning the use of shared AI chatbots (mostly on personal accounts) to speed up some activities, is seen as a big risk of data exposure. A private AI stack is a way to avoid it.</p>
+</section>
+<section id="cost-predictability" class="level3">
+<h3 class="anchored" data-anchor-id="cost-predictability">Cost predictability</h3>
+<p>Hardware and open-weights models have closed much of the cost gap. Inference costs have fallen sharply. A modest GPU cluster of servers is now in the mid-market CapEx range. Once utilization is high and steady, private AI inference often has a lower and more predictable TCO than pay-per-token APIs. For budgeting, “$X per month, known” is easier to live with than “somewhere between $8k and $45k depending on how well this works.”</p>
+</section>
+<section id="shared-models-do-not-know-how-this-company-works" class="level3">
+<h3 class="anchored" data-anchor-id="shared-models-do-not-know-how-this-company-works">Shared models do not know how this company works</h3>
+<p>Shared AI models are general. A mid-market company’s advantage often lives in specific processes, jargon, equipment, contract types, and knowledge sitting in spreadsheets, presentations, PDF documents, and people’s heads. A private AI stack (especially RAG plus optional fine-tuning of models on internal material) lets the system answer “how do we do X here?” and draft in the company’s format. That is harder to copy than a ChatGPT subscription. It is one of the few ways a mid-market firm can turn existing knowledge into a durable productivity edge without building a giant AI lab.</p>
+</section>
+<section id="control-lock-in-and-model-stability" class="level3">
+<h3 class="anchored" data-anchor-id="control-lock-in-and-model-stability">Control, lock-in, and model stability</h3>
+<p>Shared AI providers change prices, deprecate models, alter system behavior, and update terms.</p>
+</section>
+</section>
+<section id="when-companies-do-not-need-it" class="level2">
+<h2 class="anchored" data-anchor-id="when-companies-do-not-need-it">When companies do not need it</h2>
+<p>A shared AI stack is still the most practical choice for mid-market companies under specific operational conditions.</p>
+<section id="proving-roi-and-prototyping" class="level3">
+<h3 class="anchored" data-anchor-id="proving-roi-and-prototyping">Proving ROI and prototyping</h3>
+<p>A company still proving the ROI of AI gets the fastest time-to-value from shared services. It can prototype concepts quickly, using mock data or scrubbed datasets, before committing capital to dedicated infrastructure.</p>
+</section>
+<section id="public-data-and-low-risk-use-cases" class="level3">
+<h3 class="anchored" data-anchor-id="public-data-and-low-risk-use-cases">Public data and low-risk use cases</h3>
+<p>If the main use cases involve public data, generic drafting (such as SEO blogs or standard job descriptions), or external market research, the risk of exposing proprietary secrets is negligible.</p>
+</section>
+<section id="sporadic-usage-and-cost-efficiency" class="level3">
+<h3 class="anchored" data-anchor-id="sporadic-usage-and-cost-efficiency">Sporadic usage and cost efficiency</h3>
+<p>If AI usage is sporadic or limited to a few departments, the pay-as-you-go OpEx model is cost-effective. Dedicated hardware for intermittent workloads leaves expensive compute sitting idle.</p>
+</section>
+<section id="lean-it-teams-and-resource-constraints" class="level3">
+<h3 class="anchored" data-anchor-id="lean-it-teams-and-resource-constraints">Lean IT teams and resource constraints</h3>
+<p>Operating a private AI stack, even a small one, requires specialized engineering to manage infrastructure, patch models, and monitor performance. Shared services take on that work, which matters for companies with leaner IT teams.</p>
+</section>
+<section id="need-for-frontier-model-capabilities" class="level3">
+<h3 class="anchored" data-anchor-id="need-for-frontier-model-capabilities">Need for frontier model capabilities</h3>
+<p>If a company’s use cases need the complex reasoning, massive context windows, or multimodal capabilities of frontier models, hosting an equivalent open-weights model locally is often financially and technically out of reach.</p>
+</section>
+<section id="absence-of-strict-regulatory-requirements" class="level3">
+<h3 class="anchored" data-anchor-id="absence-of-strict-regulatory-requirements">Absence of strict regulatory requirements</h3>
+<p>Companies outside highly regulated sectors (such as healthcare or defense) often lack strict data residency mandates or compliance frameworks (for example HIPAA) that explicitly prohibit sending data to third-party APIs.</p>
+</section>
+</section>
+<section id="hybrid-deployments" class="level2">
+<h2 class="anchored" data-anchor-id="hybrid-deployments">Hybrid deployments</h2>
+<p>A very common approach when implementing an AI stack is to make it hybrid: shared AI models for low-risk work, and private models for anything that touches customers, R&amp;D, money, legal, or proprietary processes.</p>
+<p>In that setup, when a user asks the chatbot to “Explain GDPR,” an internal agent routes the request to a shared AI service such as ChatGPT, via API. If the request is “Analyze the attached csv file,” the request is routed to the internal LLM because it contains sensitive information.</p>
+<p>Companies keep both private and shared models in the stack for two reasons. First, it keeps private LLM requests at a manageable level for the GPU hardware available. Second, it takes advantage of frontier model capabilities from shared AI, such as hard reasoning, long multi-step agents, or advanced image generation. Putting models with those capabilities in the private AI stack could mean unnecessary hardware costs.</p>
+</section>
+<section id="unsure-if-your-company-needs-a-private-ai-stack" class="level2">
+<h2 class="anchored" data-anchor-id="unsure-if-your-company-needs-a-private-ai-stack">Unsure if your company needs a private AI stack?</h2>
+<p>Your company needs AI, even at the initial stages, for use cases such as asking your documents, summarizing emails, or giving staff an alternative to shadow AI. The question is whether it is worth taking the private AI approach.</p>
+<p>A private stack is worth considering when several of the following are true:</p>
+<section id="do-regulators-customers-or-the-board-care-where-data-is-processed-and-stored" class="level3">
+<h3 class="anchored" data-anchor-id="do-regulators-customers-or-the-board-care-where-data-is-processed-and-stored">Do regulators, customers, or the board care where data is processed and stored?</h3>
+<p>If the answer is yes, and the concern goes beyond what the vendor contract covers, that points toward private AI. Typical drivers include GDPR, HIPAA, sector rules, residency requirements, and audit expectations.</p>
+</section>
+<section id="are-the-files-people-most-want-to-use-the-ones-you-would-not-paste-into-a-public-product" class="level3">
+<h3 class="anchored" data-anchor-id="are-the-files-people-most-want-to-use-the-ones-you-would-not-paste-into-a-public-product">Are the files people most want to use the ones you would not paste into a public product?</h3>
+<p>That is often the case when daily work involves contracts, pricing, CRM records, R&amp;D documents, and financial reports.</p>
+</section>
+<section id="is-shadow-ai-already-happening-on-personal-chatgpt-or-claude-accounts" class="level3">
+<h3 class="anchored" data-anchor-id="is-shadow-ai-already-happening-on-personal-chatgpt-or-claude-accounts">Is shadow AI already happening on personal ChatGPT or Claude accounts?</h3>
+<p>If staff are already using personal accounts to speed up work, you likely need an in-house alternative that is good enough for them to actually use.</p>
+</section>
+<section id="do-you-need-a-durable-record-of-who-asked-what-on-which-documents" class="level3">
+<h3 class="anchored" data-anchor-id="do-you-need-a-durable-record-of-who-asked-what-on-which-documents">Do you need a durable record of who asked what, on which documents?</h3>
+<p>That record usually has to come with retention and access rules you control, not rules set by a shared AI vendor.</p>
+</section>
+<section id="do-answers-need-to-match-how-this-company-works" class="level3">
+<h3 class="anchored" data-anchor-id="do-answers-need-to-match-how-this-company-works">Do answers need to match how this company works?</h3>
+<p>That usually means RAG or models on your material, not a generic frontier chatbot. Internal jargon, templates, and policies are part of what the system has to get right.</p>
+</section>
+<section id="has-token-spend-risen-while-utilization-would-stay-high-and-steady" class="level3">
+<h3 class="anchored" data-anchor-id="has-token-spend-risen-while-utilization-would-stay-high-and-steady">Has token spend risen while utilization would stay high and steady?</h3>
+<p>If yes, a known monthly cost is often easier to defend than a bill that moves with token volume.</p>
+</section>
+<section id="can-you-accept-surprise-model-retirements-price-changes-or-regional-product-exits" class="level3">
+<h3 class="anchored" data-anchor-id="can-you-accept-surprise-model-retirements-price-changes-or-regional-product-exits">Can you accept surprise model retirements, price changes, or regional product exits?</h3>
+<p>If workloads have to keep running, those vendor changes on shared AI may not be acceptable.</p>
+</section>
+<section id="do-only-some-workloads-need-to-stay-private" class="level3">
+<h3 class="anchored" data-anchor-id="do-only-some-workloads-need-to-stay-private">Do only some workloads need to stay private?</h3>
+<p>A full private AI stack is not required for every task. If only some workloads are sensitive, hybrid is the decision: private for customers, money, legal, and proprietary processes, and shared models for low-risk drafting and research.</p>
+</section>
+</section>
+<section id="need-a-real-answer-on-whether-a-private-ai-stack-is-worth-it-for-your-company" class="level2">
+<h2 class="anchored" data-anchor-id="need-a-real-answer-on-whether-a-private-ai-stack-is-worth-it-for-your-company">Need a real answer on whether a private AI stack is worth it for your company?</h2>
+<p>A lot of teams sit in the middle. They are regulated enough that public tools feel very risky, but not so locked down that buying servers is an obvious yes. We will go through how sensitive the data actually is, what you would use the models for, and what running this would look like day to day. Then we will tell you which setup fits: private, shared, or hybrid.</p>
+<p>Thirty minutes on the architecture, and a recommendation you can take back to the team.</p>
+<p><a href="https://calendly.com/holobrain-ai" class="btn btn-primary btn-lg"><strong>Discuss Your Architecture</strong></a></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/holobrain\.ai");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+ © 2026 Holobrain. All rights reserved.
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../privacy.html">
+<p>Privacy Policy</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://calendly.com/holobrain-ai">
+<p>Plan Your Private AI</p>
+</a>
+  </li>  
+    <li class="nav-item">
+ <a href="#" id="open_preferences_center">Cookie Preferences</a>
+  </li>  
+</ul>
+    </div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+ <img src="../images/holobrain-ai-nvidia-inception-program-badge-rgb-for-screen.png" alt="NVIDIA Inception Program" class="footer-nvidia-badge">
+  </li>  
+</ul>
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/holobrain-ai">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
