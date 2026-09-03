@@ -1,7 +1,7 @@
 ---
 title: "Does your company need a private AI stack? A decision guide"
 canonical-url: "https://holobrain.ai/posts/does-your-company-need-a-private-ai-stack"
-description: "A practical guide for mid-market companies choosing between shared, private, and hybrid AI: what each option costs, what data control looks like in practice, and where each one actually makes sense."
+description: "A guide for mid-market companies choosing between shared, private, and hybrid AI: CapEx versus OpEx, what data control looks like day to day, and when each option fits."
 date: 2026-09-03
 categories: [Private AI]
 author: "Pablo G Baretto"
@@ -17,14 +17,14 @@ include-in-header:
       <meta property="article:tag" content="Private AI">
       <meta name="twitter:card" content="summary_large_image">
       <meta name="twitter:title" content="Does your company need a private AI stack? A decision guide">
-      <meta name="twitter:description" content="A practical guide for mid-market companies choosing between shared, private, and hybrid AI: what each option costs, what data control looks like in practice, and where each one actually makes sense.">
+      <meta name="twitter:description" content="A guide for mid-market companies choosing between shared, private, and hybrid AI: CapEx versus OpEx, what data control looks like day to day, and when each option fits.">
       <meta name="twitter:image" content="https://holobrain.ai/images/private_ai_shared_ai_tradeoff.jpeg">
       <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
         "headline": "Does your company need a private AI stack? A decision guide",
-        "description": "A practical guide for mid-market companies choosing between shared, private, and hybrid AI: what each option costs, what data control looks like in practice, and where each one actually makes sense.",
+        "description": "A guide for mid-market companies choosing between shared, private, and hybrid AI: CapEx versus OpEx, what data control looks like day to day, and when each option fits.",
         "author": { "@type": "Person", "name": "Pablo G Baretto" },
         "datePublished": "2026-09-03",
         "image": "https://holobrain.ai/images/private_ai_shared_ai_tradeoff.jpeg",
