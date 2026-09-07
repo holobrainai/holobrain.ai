@@ -40,7 +40,7 @@ To provide the capabilities of major AI platforms without the risk of exposing y
 ::: {.decision-bridge}
 Not sure if your company needs a private or shared AI stack?
 
-[Does your company need a private AI stack?](posts/does-your-company-need-a-private-ai-stack.qmd)
+[Does your company need a private AI stack?](/posts/does-your-company-need-a-private-ai-stack)
 :::
 
 ## Our Key Pillars
