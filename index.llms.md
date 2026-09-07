@@ -24,7 +24,7 @@ To provide the capabilities of major AI platforms without the risk of exposing y
 
 Not sure if your company needs a private or shared AI stack?
 
-[Does your company need a private AI stack?](posts/does-your-company-need-a-private-ai-stack.llms.md)
+[Does your company need a private AI stack?](./posts/does-your-company-need-a-private-ai-stack)
 
 ## Our Key Pillars
 
