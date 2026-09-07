@@ -22,6 +22,10 @@ To provide the capabilities of major AI platforms without the risk of exposing y
 - 100% operational control on your infrastructure
 - No per-token surprises or recurring API fees
 
+Not sure if your company needs a private or shared AI stack?
+
+[Does your company need a private AI stack?](posts/does-your-company-need-a-private-ai-stack.llms.md)
+
 ## Our Key Pillars
 
 ### Total Data Sovereignty
